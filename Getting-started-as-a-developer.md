@@ -1,57 +1,56 @@
 # Install software to access GitHub #
-There are several options available, some with command-line access and others with Explorer shell integration or stand-alone GUIs. The PyCharm development environment, which we recommend, can access git if it is installed from: https://git-scm.com/downloads
+There are several options available, some with command-line access and others with Explorer shell integration or stand-alone GUIs. The PyCharm development environment, which we recommend, can access git if it is installed from:  
+https://git-scm.com/downloads
 # Install PyCharm Community IDE #
 https://www.jetbrains.com/pycharm/
 This is the recommended development environment, but you can use your favorite Python development environment.
 # Install Qt 5 Open Source #
 http://www.qt.io/download-open-source/
 # Install Anaconda #
-get Python version 2.7 from: https://www.continuum.io/downloads
-Install into a new folder named Anaconda2 in user’s home folder. (Called ~/Anaconda2 below.)
-Choose both: Add Anaconda to my PATH and Register Anaconda as my default Python 2.7.
-This will automatically add to PATH, for example: C:\Users\...\Anaconda2;C:\Users\...\Anaconda2\Scripts;C:\Users\...\Anaconda2\Library\bin;
-If Anaconda3 was previously installed:
-Open Control Panel/System/Advanced/Environment Variables/User/PATH and remove any paths that include Anaconda3.
+get Python version 2.7 from: https://www.continuum.io/downloads  
+Install into a new folder named Anaconda2 in user’s home folder. (Called ~/Anaconda2 below.)  
+Choose both: Add Anaconda to my PATH and Register Anaconda as my default Python 2.7.  
+This will automatically add to PATH, for example:  
+C:\Users\...\Anaconda2;C:\Users\...\Anaconda2\Scripts;C:\Users\...\Anaconda2\Library\bin;  
+If Anaconda3 was previously installed:  
+Open Control Panel/System/Advanced/Environment Variables/User/PATH and remove any paths that include Anaconda3.  
 ## For convenient access, copy the folder: ##
-C:\Users\...\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Anaconda2 (64-bit)
-to ~\Desktop\Anaconda2
-In this folder, find Anaconda Prompt, run it, and inside the command prompt:
-conda install pyqt
-  (This installs pyqt4 which is compatible with Qt versions 4 and 5.)
-conda install qtconsole
-  (needed for the script editor interface; this will also make sure ipython is installed)
-conda install -c https://conda.anaconda.org/trent pymsgbox
-  (needed by a demonstration plugin)
-pip install SWMM5
-  (needed to run SWMM5, see https://pypi.python.org/pypi/SWMM5)
-pip install enum34
-  (We use Enum class which is new in Python 3, this is a version of it for Python 2.)
+C:\Users\...\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Anaconda2 (64-bit)  
+to ~\Desktop\Anaconda2  
+In this folder, find Anaconda Prompt, run it, and inside the command prompt:  
+    conda install pyqt  
+(This installs pyqt4 which is compatible with Qt versions 4 and 5.)  
+    conda install qtconsole  
+(needed for the script editor interface; this will also make sure ipython is installed)  
+    conda install -c https://conda.anaconda.org/trent pymsgbox  
+(needed by a demonstration plugin)  
+    pip install SWMM5  
+(needed to run SWMM5, see https://pypi.python.org/pypi/SWMM5)  
+    pip install enum34  
+(We use Enum class which is new in Python 3, this is a version of it for Python 2.)  
 keep the shell open if using command-line git for getting source code below.
 # Get source code from GitHub
 ## Using PyCharm:
-Start PyCharm, click “Check out from Version Control”, choose GitHub.
-Log in and choose whether to save your password or use a master password.
-Repository URL: https://github.com/USEPA/SWMM-EPANET_User_Interface.git
-Directory: choose the parent directory to put the new directory in.
-Directory Name: recommend leaving it as the default: SWMM-EPANET_User_Interface
-Answer No when asked whether to open the directory.
-Choose “Open” on the same splash screen where you chose to check out before.
-Open the src folder inside the SWMM-EPANET_User_Interface folder.
-If you see a message “Unregistered VCS root detected” choose “Add root”
-If you do not see the project files, use View/Tool Windows/Project.
+Start PyCharm, click “Check out from Version Control”, choose GitHub.  
+Log in and choose whether to save your password or use a master password.  
+Repository URL: https://github.com/USEPA/SWMM-EPANET_User_Interface.git  
+Directory: choose the parent directory to put the new directory in.  
+Directory Name: recommend leaving it as the default: SWMM-EPANET_User_Interface  
+Answer Yes when asked whether to open the directory.  
+If you do not see the project files, use View/Tool Windows/Project.  
 This is the latest release version. For the development version, find “Git: master” in the status bar in the lower right part of PyCharm, click it, choose origin/dev, “Checkout as new local branch”,
-Enter name of new branch: dev
-OK
+Enter name of new branch: dev  
+OK  
 
 ## You can instead use git command line if you are not using PyCharm:
-Change into directory where project folder from repository will be added, then:
-git clone https://github.com/USEPA/SWMM-EPANET_User_Interface.git
+Change into directory where project folder from repository will be added, then:  
+    git clone https://github.com/USEPA/SWMM-EPANET_User_Interface.git
 The above command gets the latest release version. For the development version, also do this:
-cd SWMM-EPANET_User_Interface
-git checkout dev
-To start working on a new feature:
-git checkout -b new-feature-name dev
-git should respond:  Switched to a new branch 'new-feature-name'
+    cd SWMM-EPANET_User_Interface
+    git checkout dev
+To start working on a new feature:  
+    git checkout -b new-feature-name dev
+    git should respond:  Switched to a new branch 'new-feature-name'
 
 # Run PyCharm
 Open folder: SWMM-EPANET_User_Interface\src
