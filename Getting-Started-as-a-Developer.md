@@ -15,8 +15,13 @@ C:\Users\...\Anaconda2;C:\Users\...\Anaconda2\Scripts;C:\Users\...\Anaconda2\Lib
 If Anaconda3 was previously installed:  
 Open Control Panel/System/Advanced/Environment Variables/User/PATH and remove any paths that include Anaconda3.  
 ## For convenient access, copy the folder: ##
-C:\Users\...\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Anaconda2 (64-bit)  
-to ~\Desktop\Anaconda2  
+
+    C:\Users\...\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Anaconda2 (64-bit)  
+
+to the desktop as:
+
+    ~\Desktop\Anaconda2  
+
 In this folder, find Anaconda Prompt, run it, and inside the command prompt:  
 
     conda install pyqt  
@@ -55,44 +60,62 @@ OK
 
 ## You can instead use git command line if you are not using PyCharm:
 Change into directory where project folder from repository will be added, then:  
-    git clone https://github.com/USEPA/SWMM-EPANET_User_Interface.git
+
+    git clone https://github.com/USEPA/SWMM-EPANET_User_Interface.git  
+
 The above command gets the latest release version. For the development version, also do this:
-    cd SWMM-EPANET_User_Interface
-    git checkout dev
+
+    cd SWMM-EPANET_User_Interface  
+    git checkout dev  
+
 To start working on a new feature:  
-    git checkout -b new-feature-name dev
-    git should respond:  Switched to a new branch 'new-feature-name'
+
+    git checkout -b new-feature-name dev  
+    git should respond:  Switched to a new branch 'new-feature-name'  
 
 # Run PyCharm
-Open folder: SWMM-EPANET_User_Interface\src
-If you do not see the project files, use View/Tool Windows/Project.
-After getting the code using one of the options above, in PyCharm:
-File/Settings/Project:.../Project Interpreter: choose ~\Anaconda2\python.exe (press OK)
-Wait while PyCharm searches through the Python folders. (Status in bottom bar of PyCharm.)
-This can take a long time. You can start looking at code while this completes.
-right-click “frmMain.py”in the Project window, choose “Debug frmMain”
-Green “Play” button runs, “Bug” button next to it runs in debug mode.
+- Open folder: SWMM-EPANET_User_Interface\src
+- If you do not see the project files, use View/Tool Windows/Project.
+- After getting the code using one of the options above, in PyCharm:
+- File/Settings/Project:.../Project Interpreter: choose ~\Anaconda2\python.exe (press OK)
+- Wait while PyCharm searches through the Python folders. (Status in bottom bar of PyCharm.)
+- This can take a long time. You can start looking at code while this completes.
+- Right-click “frmMain.py”in the Project window, choose “Debug frmMain”
+- Green “Play” button runs the last thing you chose to run, “Bug” button next to it runs in debug mode.
+
 # THIS IS THE END OF INSTRUCTIONS FOR NORMAL DEVELOPMENT SETUP
 Below are specialized instructions for unusual situations:
 ## Code Documentation Generation
-If you are going to generate documentation with Doxygen:
+If you are going to generate documentation with Doxygen:  
 The additional package doxypypy is recommended. (See https://github.com/Feneric/doxypypy.):
-pip install doxypypy
+
+    pip install doxypypy
+
 Create batch file ~\Anaconda2\Scripts\py_filter.bat containing one line:
-doxypypy -a -c %1
+
+    doxypypy -a -c %1
+
 ## Installing development environment for QGIS-integrated version:
-First, install QGIS using the OSGeo4W installer from: https://www.qgis.org/en/site/forusers/download.html
-Install in C:\OSGeo4W64 (adjust instructions below if not)
-Do not install SAGA or GRASS, only QGIS and its libraries.
-In Control Panel/System/Advanced/Environment Variables/User, set some variables:
-OSGEO4W_ROOT=C:\OSGeo4W64
-QGIS=C:\OSGeo4W64\apps\qgis
-QGIS_PREFIX_PATH=C:\OSGeo4W64\apps\qgis
-PATH=C:\OSGeo4W64\bin;C:\OSGeo4W64\apps\qgis\bin
-PYTHONHOME=C:\OSGeo4W64\apps\Python27
-PYTHONPATH=C:\OSGeo4W64\apps\qgis\python
+1 First, install QGIS using the OSGeo4W installer from: https://www.qgis.org/en/site/forusers/download.html
+1 Install in C:\OSGeo4W64 (adjust instructions below if not)
+ Do not install SAGA or GRASS, only QGIS and its libraries.
+1 In Control Panel/System/Advanced/Environment Variables/User, set some variables:
+
+    OSGEO4W_ROOT=C:\OSGeo4W64
+    QGIS=C:\OSGeo4W64\apps\qgis
+    QGIS_PREFIX_PATH=C:\OSGeo4W64\apps\qgis
+    PATH=C:\OSGeo4W64\bin;C:\OSGeo4W64\apps\qgis\bin
+    PYTHONHOME=C:\OSGeo4W64\apps\Python27
+    PYTHONPATH=C:\OSGeo4W64\apps\qgis\python
+
 Open an OSGeo4W Shell, and in it:
-pip install qtconsole
-pip install enum34
-In PyCharm:
-File/Settings/Project: SWMM/Project Interpreter: C:\OSGeo4W64\bin\python.exe (press OK)
+
+    pip install qtconsole
+    pip install enum34
+
+In PyCharm:  
+File/Settings/Project: SWMM/Project Interpreter:
+
+    C:\OSGeo4W64\bin\python.exe
+
+(press OK)
