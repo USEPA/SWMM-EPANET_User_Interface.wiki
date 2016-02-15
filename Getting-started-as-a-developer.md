@@ -1,15 +1,18 @@
-# Install software to access GitHub
-There are several options available, some with command-line access and others with Explorer shell integration or stand-alone GUIs. The PyCharm development environment, which we recommend, has built-in access to git.
-# Install PyCharm Community IDE from https://www.jetbrains.com/pycharm/
-This is optional, but is the recommended development environment.
-# Install Qt 5 Open Source from: http://www.qt.io/download-open-source/
-# Install Anaconda (Python version 2.7) from https://www.continuum.io/downloads
-into a new folder named Anaconda2 in user’s home folder. (Called ~/Anaconda2 below.)
-## Choose both: Add Anaconda to my PATH and Register Anaconda as my default Python 2.7.
+# Install software to access GitHub #
+There are several options available, some with command-line access and others with Explorer shell integration or stand-alone GUIs. The PyCharm development environment, which we recommend, can access git if it is installed from: https://git-scm.com/downloads
+# Install PyCharm Community IDE #
+https://www.jetbrains.com/pycharm/
+This is the recommended development environment, but you can use your favorite Python development environment.
+# Install Qt 5 Open Source #
+http://www.qt.io/download-open-source/
+# Install Anaconda #
+get Python version 2.7 from: https://www.continuum.io/downloads
+Install into a new folder named Anaconda2 in user’s home folder. (Called ~/Anaconda2 below.)
+Choose both: Add Anaconda to my PATH and Register Anaconda as my default Python 2.7.
 This will automatically add to PATH, for example: C:\Users\...\Anaconda2;C:\Users\...\Anaconda2\Scripts;C:\Users\...\Anaconda2\Library\bin;
 If Anaconda3 was previously installed:
 Open Control Panel/System/Advanced/Environment Variables/User/PATH and remove any paths that include Anaconda3.
-## For convenient access, copy the folder:
+## For convenient access, copy the folder: ##
 C:\Users\...\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Anaconda2 (64-bit)
 to ~\Desktop\Anaconda2
 In this folder, find Anaconda Prompt, run it, and inside the command prompt:
