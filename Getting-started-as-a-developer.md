@@ -18,17 +18,28 @@ Open Control Panel/System/Advanced/Environment Variables/User/PATH and remove an
 C:\Users\...\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Anaconda2 (64-bit)  
 to ~\Desktop\Anaconda2  
 In this folder, find Anaconda Prompt, run it, and inside the command prompt:  
+
     conda install pyqt  
+
 (This installs pyqt4 which is compatible with Qt versions 4 and 5.)  
+
     conda install qtconsole  
+
 (needed for the script editor interface; this will also make sure ipython is installed)  
+
     conda install -c https://conda.anaconda.org/trent pymsgbox  
+
 (needed by a demonstration plugin)  
+
     pip install SWMM5  
+
 (needed to run SWMM5, see https://pypi.python.org/pypi/SWMM5)  
+
     pip install enum34  
+
 (We use Enum class which is new in Python 3, this is a version of it for Python 2.)  
-keep the shell open if using command-line git for getting source code below.
+
+Keep the shell open if using command-line git for getting source code below.
 # Get source code from GitHub
 ## Using PyCharm:
 Start PyCharm, click “Check out from Version Control”, choose GitHub.  
