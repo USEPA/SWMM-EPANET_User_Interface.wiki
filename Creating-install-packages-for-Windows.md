@@ -1,6 +1,8 @@
-Using pyinstaller (pip install pyinstaller)
+# Using PyInstaller to make a package for SWMM or EPANET
 
-Edit pyinstaller file in Python installation folder (for example Anaconda2 or OSGeo4W64/apps/Python27) in /Lib/site-packages/PyInstaller/loader/rthooks/pyi_rth_qt4plugins.py:
+pip install pyinstaller
+
+Edit a file to make PyInstaller set the correct api version: In the Python installation folder (for example Anaconda2 or OSGeo4W64/apps/Python27) in Lib/site-packages/PyInstaller/loader/rthooks, edit the file pyi_rth_qt4plugins.py.
 
 After the lines:
 
@@ -13,13 +15,10 @@ Insert the following lines:
     import sip
     sip.setapi("QString", 2)
     sip.setapi("QVariant", 2)
-    sip.setapi("QDate", 2)
-    sip.setapi("QDateTime", 2)
-    sip.setapi("QTextStream", 2)
-    sip.setapi("QTime", 2)
-    sip.setapi("QUrl", 2)
 
-The source code needs to be checked out of GitHub. These instructions assume it is checked out into ~\SWMM-EPANET_User_Interface, a folder that contains, among other things, a folder named src. In place of the tilde, use the full path while following these instructions.
+Edit the QT Console file Lib/site-packages/qtconsole/qt_loaders.py to insert "return True" at the top of the function has_binding. (Otherwise the checking it does will fail in the pyinstaller package and the program will not run.)
+
+The source code needs to be checked out of GitHub. These instructions assume it is checked out into ~\SWMM-EPANET_User_Interface, a folder that contains, among other things, a folder named src. In place of the tilde at the beginning, use the full path while following these instructions.
 
 In a command prompt, first be sure the full path to the src folder is first in PYTHONPATH environment variable, followed by where Python is installed, for example:
 
