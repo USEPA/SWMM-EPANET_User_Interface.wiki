@@ -1,6 +1,6 @@
 Using pyinstaller (pip install pyinstaller)
 
-Edit pyinstaller file Anaconda2/Lib/site-packages/PyInstaller/loader/rthooks/pyi_rth_qt4plugins.py:
+Edit pyinstaller file in Python installation folder (for example Anaconda2 or OSGeo4W64/apps/Python27) in /Lib/site-packages/PyInstaller/loader/rthooks/pyi_rth_qt4plugins.py:
 
 After the lines:
 
