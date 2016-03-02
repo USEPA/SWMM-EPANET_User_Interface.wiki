@@ -32,7 +32,7 @@ Within the frmMainSWMM folder, double-click on frmMainSWMM.exe. **Update these n
 
 The following window will appear:
 
-![](c:\temp\swmmmain.png)
+![](doc/SWMMmain.PNG)
 
 From the 'File' menu, choose 'Open'.  You will be prompted to open a SWMM input (.inp) file.
 
@@ -48,7 +48,9 @@ From 'Plugins:Scripting:IPython', the user can produce a window with an IPython 
 
 session.project.options.min_slope = 0.05
 
-The 'Plugins' menu also includes a menu for selecting each of the plugins within the installation 'plugins' folder.  This installation package includes two sample plugins, one to do perform a user-defined calculation on the menu click, and another which adds a 'P_Summary' menu to the user interface with several submenus.
+From 'Plugins:Scripting:Exec', the user is prompted for the name of a .py file containing a Python script.  After identifying the script, the script will automatically be executed. 
+
+The 'Plugins' menu also includes a menu for selecting each of the plugins within the installation 'plugins' folder.  This installation package includes a sample plugin which adds a 'P_Summary' menu to the user interface with several submenus.
 
 To run EPANET:
 
