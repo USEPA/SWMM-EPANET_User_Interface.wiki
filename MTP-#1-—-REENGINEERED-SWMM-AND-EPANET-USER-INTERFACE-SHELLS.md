@@ -41,6 +41,7 @@ From the 'File' menu, choose 'Open'.  You will be prompted to open a SWMM input 
 With a SWMM input file open, the project title and options are available for testing.  Click any of these 8 items and an editing dialog will appear.
 
 ![](https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/doc/images/SWMMedit.PNG)
+
 ![](https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/doc/images/SWMMgeneral.PNG)
 
 After the desired edits are complete, the project can be saved using the 'File:Save' menu item.
@@ -53,7 +54,7 @@ The 'Plugins' menu is used for accessing scripting and plug-in options.
 
 From 'Plugins:Scripting:IPython', the user can produce a window with an IPython prompt for running commands.  
 
-![](https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/doc/images/SWMMipython.PNG)
+![](https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/doc/images/swmmipython.PNG)
 
 For example, the user could enter the following text to change the minimum slope to 0.05:
 
