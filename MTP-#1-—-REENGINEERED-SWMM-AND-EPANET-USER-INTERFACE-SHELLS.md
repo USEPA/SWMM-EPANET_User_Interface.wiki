@@ -22,8 +22,11 @@ The following capabilities are included in this MTP:
 The installation packages for SWMM and EPANET can be obtained from the following links:
 https://github.com/USEPA/SWMM-EPANET_User_Interface/update_me
 
-The files should be placed in a local directory.  
+The files should be placed together in a local subdirectory.  
 
 ### Instructions for Running the Software
 ### Test Sequences and Results
 ### System Documentation
+### Known Limitations
+
+The installation packages run only on 64-bit windows computers at this point.
