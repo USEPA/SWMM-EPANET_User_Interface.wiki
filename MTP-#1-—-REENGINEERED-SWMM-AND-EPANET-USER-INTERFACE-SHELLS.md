@@ -32,7 +32,23 @@ Within the frmMainSWMM folder, double-click on frmMainSWMM.exe. **Update these n
 
 The following window will appear:
 
+![](c:\temp\swmmmain.png)
 
+From the 'File' menu, choose 'Open'.  You will be prompted to open a SWMM input (.inp) file.
+
+With a SWMM input file open, the project title and options are available for testing.  Click any of these 8 items and an editing dialog will appear.
+
+After the desired edits are complete, the project can be saved using the 'File:Save' menu item.
+
+The simulation can be run by clicking the lightening bolt icon or through the 'Project:Run Simulation' menu item.
+
+The 'Plugins' menu is used for accessing scripting and plug-in options.  
+
+From 'Plugins:Scripting:IPython', the user can produce a window with an IPython prompt for running commands.  For example, the user could enter the following text to change the minimum slope to 0.05:
+
+session.project.options.min_slope = 0.05
+
+The 'Plugins' menu also includes a menu for selecting each of the plugins within the installation 'plugins' folder.  This installation package includes two sample plugins, one to do perform a user-defined calculation on the menu click, and another which adds a 'P_Summary' menu to the user interface with several submenus.
 
 To run EPANET:
 
