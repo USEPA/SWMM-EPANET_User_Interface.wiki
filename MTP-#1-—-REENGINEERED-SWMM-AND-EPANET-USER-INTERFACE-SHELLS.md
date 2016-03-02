@@ -20,11 +20,24 @@ The following capabilities are included in this MTP:
 ### Installation Instructions
 
 The installation packages for SWMM and EPANET can be obtained from the following links:
-https://github.com/USEPA/SWMM-EPANET_User_Interface/update_me
+https://github.com/USEPA/SWMM-EPANET_User_Interface/**update_me**
 
 The files should be placed together in a local subdirectory.  
 
 ### Instructions for Running the Software
+
+To run SWMM:
+
+Within the frmMainSWMM folder, double-click on frmMainSWMM.exe. **Update these names?**
+
+The following window will appear:
+
+
+
+To run EPANET:
+
+Within the frmMainEPANET folder, double-click on frmMainEPANET.exe. ** Update these names?**
+
 ### Test Sequences and Results
 ### System Documentation
 ### Known Limitations
