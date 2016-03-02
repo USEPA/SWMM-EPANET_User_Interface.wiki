@@ -102,8 +102,6 @@ System documentation including class diagrams can be found here:
 
 https://cdn.rawgit.com/USEPA/SWMM-EPANET_User_Interface/master/doc/Doxygen/html/index.html
 
-https://github.com/USEPA/SWMM-EPANET_User_Interface/doc/Doxygen/html/index.html
-
 ### Known Limitations
 
 The installation packages run only on 64-bit windows computers at this point.
