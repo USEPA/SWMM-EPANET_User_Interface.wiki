@@ -32,25 +32,38 @@ Within the frmMainSWMM folder, double-click on frmMainSWMM.exe. **Update these n
 
 The following window will appear:
 
-![](doc/SWMMmain.PNG)
+![](https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/doc/images/SWMMmain.PNG)
 
 From the 'File' menu, choose 'Open'.  You will be prompted to open a SWMM input (.inp) file.
 
+![](https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/doc/images/SWMMopen.PNG)
+
 With a SWMM input file open, the project title and options are available for testing.  Click any of these 8 items and an editing dialog will appear.
+
+![](https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/doc/images/SWMMedit.PNG)
+![](https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/doc/images/SWMMgeneral.PNG)
 
 After the desired edits are complete, the project can be saved using the 'File:Save' menu item.
 
 The simulation can be run by clicking the lightening bolt icon or through the 'Project:Run Simulation' menu item.
 
+![](https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/doc/images/SWMMrun.PNG)
+
 The 'Plugins' menu is used for accessing scripting and plug-in options.  
 
-From 'Plugins:Scripting:IPython', the user can produce a window with an IPython prompt for running commands.  For example, the user could enter the following text to change the minimum slope to 0.05:
+From 'Plugins:Scripting:IPython', the user can produce a window with an IPython prompt for running commands.  
+
+![](https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/doc/images/SWMMipython.PNG)
+
+For example, the user could enter the following text to change the minimum slope to 0.05:
 
 session.project.options.min_slope = 0.05
 
 From 'Plugins:Scripting:Exec', the user is prompted for the name of a .py file containing a Python script.  After identifying the script, the script will automatically be executed. 
 
-The 'Plugins' menu also includes a menu for selecting each of the plugins within the installation 'plugins' folder.  This installation package includes a sample plugin which adds a 'P_Summary' menu to the user interface with several submenus.
+The 'Plugins' menu also includes a menu for selecting each of the plugins within the installation 'plugins' folder.  This installation package includes a sample plugin which adds a 'Summary' menu to the user interface with several submenus.
+
+![](https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/doc/images/SWMMplugin.PNG)
 
 To run EPANET:
 
