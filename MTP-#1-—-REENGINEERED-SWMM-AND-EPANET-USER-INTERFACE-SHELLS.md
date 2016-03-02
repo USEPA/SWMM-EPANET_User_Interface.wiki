@@ -71,7 +71,17 @@ To run EPANET:
 Within the frmMainEPANET folder, double-click on frmMainEPANET.exe. **Update these names?**
 
 ### Test Sequences and Results
+
+Unit tests are provided in the folder test/core/swmm and test/core/epanet.  To run these tests, run the python script test_all within each folder.  The results of the unit tests are provided here:
+
+SWMM Unit Test Results:
+https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/test/core/epanet/test_results_epanet.html
+
+EPANET Unit Test Results:
+https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/test/core/epanet/test_results_epanet.html
+
 ### System Documentation
+
 ### Known Limitations
 
 The installation packages run only on 64-bit windows computers at this point.
