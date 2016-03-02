@@ -36,7 +36,7 @@ The following window will appear:
 
 From the 'File' menu, choose 'Open'.  You will be prompted to open a SWMM input (.inp) file.
 
-![](https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/doc/images/SWMMopen.PNG)
+![](https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/doc/images/swmmopen.PNG)
 
 With a SWMM input file open, the project title and options are available for testing.  Click any of these 8 items and an editing dialog will appear.
 
@@ -64,7 +64,7 @@ From 'Plugins:Scripting:Exec', the user is prompted for the name of a .py file c
 
 The 'Plugins' menu also includes a menu for selecting each of the plugins within the installation 'plugins' folder.  This installation package includes a sample plugin which adds a 'Summary' menu to the user interface with several submenus.
 
-![](https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/doc/images/SWMMplugin.PNG)
+![](https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/doc/images/swmmplugin.PNG)
 
 To run EPANET:
 
