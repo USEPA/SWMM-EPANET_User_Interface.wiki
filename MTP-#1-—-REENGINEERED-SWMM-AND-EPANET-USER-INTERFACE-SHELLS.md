@@ -70,6 +70,16 @@ To run EPANET:
 
 Within the frmMainEPANET folder, double-click on frmMainEPANET.exe. **Update these names?**
 
+The following window will appear:
+
+![](https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/doc/images/EPANETmain.PNG)
+
+From the 'File' menu, choose 'Open'.  You will be prompted to open an EPANET input (.inp) file.
+
+As with the SWMM project, with an EPANET input file open, the project title and options are available for testing.  Click any of these 8 items and an editing dialog will appear.
+
+![](https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/doc/images/EPANETedit.PNG)
+
 ### Test Sequences and Results
 
 Unit tests are provided in the folder test/core/swmm and test/core/epanet.  To run these tests, run the python script test_all within each folder.  The results of the unit tests are provided here:
