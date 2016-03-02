@@ -28,7 +28,7 @@ Run EPANET-UI_MTP1.exe to install EPANET, and run SWMM-UI-MTP1.exe to install SW
 
 To run SWMM:
 
-Within the frmMainSWMM folder, double-click on frmMainSWMM.exe. **Update these names?**
+From the desktop shortcut or from the start menu, double-click on SWMM-UI.
 
 The following window will appear:
 
@@ -68,7 +68,7 @@ The 'Plugins' menu also includes a menu for selecting each of the plugins within
 
 To run EPANET:
 
-Within the frmMainEPANET folder, double-click on frmMainEPANET.exe. **Update these names?**
+From the desktop shortcut or from the start menu, double-click on EPANET-UI.
 
 The following window will appear:
 
