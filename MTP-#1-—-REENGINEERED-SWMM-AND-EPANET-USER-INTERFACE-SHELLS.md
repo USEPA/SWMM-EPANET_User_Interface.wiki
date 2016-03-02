@@ -21,7 +21,7 @@ The following capabilities are included in this MTP:
 
 The installation packages for SWMM and EPANET can be obtained from the following links:
 
-https://rawgit.com/USEPA/SWMM-EPANET_User_Interface/releases/download/MTP1/EPANET-UI-MTP1.exe
+https://github.com/USEPA/SWMM-EPANET_User_Interface/releases/download/MTP1/EPANET-UI-MTP1.exe
 
 https://rawgit.com/USEPA/SWMM-EPANET_User_Interface/releases/download/MTP1/SWMM-UI-MTP1.exe
 
