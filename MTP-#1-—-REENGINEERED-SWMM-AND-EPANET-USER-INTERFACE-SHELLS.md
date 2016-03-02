@@ -36,7 +36,7 @@ The following window will appear:
 
 To run EPANET:
 
-Within the frmMainEPANET folder, double-click on frmMainEPANET.exe. ** Update these names?**
+Within the frmMainEPANET folder, double-click on frmMainEPANET.exe. **Update these names?**
 
 ### Test Sequences and Results
 ### System Documentation
