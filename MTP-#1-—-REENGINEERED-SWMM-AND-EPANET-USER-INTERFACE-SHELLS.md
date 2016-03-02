@@ -88,6 +88,10 @@ https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/test/u
 
 ### System Documentation
 
+System documentation including class diagrams can be found here:
+
+https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/trunk/doc/Doxygen/
+
 ### Known Limitations
 
 The installation packages run only on 64-bit windows computers at this point.
