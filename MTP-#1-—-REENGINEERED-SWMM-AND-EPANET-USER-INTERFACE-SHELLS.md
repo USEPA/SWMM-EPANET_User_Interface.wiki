@@ -94,7 +94,7 @@ https://cdn.rawgit.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/test/core/epanet/
 
 UI tests are provided in the folder test/UI.  To run these tests, run the python script test_any. The results of the unit tests are provided here:
 
-https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/test/ui/test_results_ui.html
+https://cdn.rawgit.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/test/ui/test_results_ui.html
 
 ### System Documentation
 
