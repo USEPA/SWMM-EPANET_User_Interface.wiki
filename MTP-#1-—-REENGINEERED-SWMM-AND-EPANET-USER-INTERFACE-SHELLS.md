@@ -22,7 +22,7 @@ The following capabilities are included in this MTP:
 The installation packages for SWMM and EPANET can be obtained from the following links:
 https://github.com/USEPA/SWMM-EPANET_User_Interface/**update_me**
 
-The files should be placed together in a local subdirectory.  
+Run EPANET-UI_MTP1.exe to install EPANET, and run SWMM-UI-MTP1.exe to install SWMM.
 
 ### Instructions for Running the Software
 
