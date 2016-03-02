@@ -48,7 +48,7 @@ After the desired edits are complete, the project can be saved using the 'File:S
 
 The simulation can be run by clicking the lightening bolt icon or through the 'Project:Run Simulation' menu item.
 
-![](https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/doc/images/SWMMrun.PNG)
+![](https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/doc/images/swmmrun.PNG)
 
 The 'Plugins' menu is used for accessing scripting and plug-in options.  
 
