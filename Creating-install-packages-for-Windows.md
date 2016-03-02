@@ -35,3 +35,8 @@ For EPANET, these steps are similar:
     cd SWMM-EPANET_User_Interface\src\ui\EPANET
     rmdir /S /Q build dist
     pyinstaller frmMainEPANET.spec
+
+Rename the main executable if desired, for example from frmMainSWMM.exe to SWMM-UI.exe.
+
+Remove any unnecessary libraries included by PyInstaller. In the next release we expect to need some of these, but for now we were able to remove matplotlib, numpy, pandas, scipy, hdf5, alabaster, docutils, mpl-data, and sphynx from the package, shrinking it from 430 to 100 megabytes.
+
