@@ -100,7 +100,7 @@ https://cdn.rawgit.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/test/ui/test_resu
 
 System documentation including class diagrams can be found here:
 
-https://raw.githubusercontent.com/USEPA/SWMM-EPANET_User_Interface/doc/Doxygen/html/index.html
+https://cdn.rawgit.com/USEPA/SWMM-EPANET_User_Interface/master/doc/Doxygen/html/index.html
 
 https://github.com/USEPA/SWMM-EPANET_User_Interface/doc/Doxygen/html/index.html
 
