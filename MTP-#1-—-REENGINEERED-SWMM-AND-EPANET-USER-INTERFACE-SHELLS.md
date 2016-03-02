@@ -16,3 +16,8 @@ The following capabilities are included in this MTP:
 * Install Package for Windows
 * Editing SWMM project title and options
 * Editing EPANET project title and options
+
+### Installation Instructions
+### Instructions for Running the Software
+### Test Sequences and Results
+### System Documentation
