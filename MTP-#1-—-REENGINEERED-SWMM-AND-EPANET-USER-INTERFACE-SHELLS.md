@@ -18,6 +18,12 @@ The following capabilities are included in this MTP:
 * Editing EPANET project title and options
 
 ### Installation Instructions
+
+The installation packages for SWMM and EPANET can be obtained from the following links:
+https://github.com/USEPA/SWMM-EPANET_User_Interface/update_me
+
+The files should be placed in a local directory.  
+
 ### Instructions for Running the Software
 ### Test Sequences and Results
 ### System Documentation
