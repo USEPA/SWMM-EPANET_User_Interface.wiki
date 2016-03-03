@@ -89,7 +89,7 @@ Unit tests are provided in the folder test/core/swmm and test/core/epanet.  To r
 
 SWMM Unit Test Results:
 
-https://cdn.rawgit.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/test/core/epanet/test_results_epanet.html
+https://cdn.rawgit.com/USEPA/SWMM-EPANET_User_Interface/dev-ui/test/core/swmm/test_results_swmm.html
 
 EPANET Unit Test Results:
 
