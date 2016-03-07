@@ -40,3 +40,14 @@ Rename the main executable if desired, for example from frmMainSWMM.exe to SWMM-
 
 Remove any unnecessary libraries included by PyInstaller. In the next release we expect to need some of these, but for now we were able to remove matplotlib, numpy, pandas, scipy, hdf5, alabaster, docutils, mpl-data, and sphynx from the package, shrinking it from 430 to 100 megabytes.
 
+At this point, the dist folder contains all that is needed to run the software. This folder can be zipped up into an archive and sent to anyone running 64-bit Windows 7 or newer and they can unzip and run it. 
+
+For MTP 1, the additional step was taken of building an Inno Setup install package from this folder to make installation look more professional than just sending around a zip archive. Inno Setup is a free installer for Windows and is available at: 
+
+http://www.jrsoftware.org/isinfo.php
+
+The Inno Setup configuration file for building each package is included in the repository:
+
+https://github.com/USEPA/SWMM-EPANET_User_Interface/blob/master/src/ui/SWMM/SWMM-UI.iss
+
+https://github.com/USEPA/SWMM-EPANET_User_Interface/blob/master/src/ui/EPANET/EPANET-UI.iss
