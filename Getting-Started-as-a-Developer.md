@@ -14,7 +14,8 @@ This will automatically add to PATH, for example:
 C:\Users\...\Anaconda2;C:\Users\...\Anaconda2\Scripts;C:\Users\...\Anaconda2\Library\bin;  
 If Anaconda3 was previously installed:  
 Open Control Panel/System/Advanced/Environment Variables/User/PATH and remove any paths that include Anaconda3.  
-## For convenient access, copy the folder: ##
+
+For convenient access, copy the folder:
 
     C:\Users\...\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Anaconda2 (64-bit)  
 
@@ -70,9 +71,12 @@ To start working on a new feature:
 - Open folder: SWMM-EPANET_User_Interface\src
 - If you do not see the project files, use View/Tool Windows/Project.
 - After getting the code using one of the options above, in PyCharm:
-- File/Settings/Project:.../Project Interpreter: choose ~\Anaconda2\python.exe (press OK)
-- Wait while PyCharm searches through the Python folders. (Status in bottom bar of PyCharm.)
-- This can take a long time. You can start looking at code while this completes.
+- In PyCharm, in the Project view, right-click folder "src" and choose "Mark Directory As"/"Sources Root"
+- Right-click the top item in the Project view "SWMM-EPANET_User_Interface..." and "Mark Directory As"/"Sources Root"
+- File/Settings/Build, Execution, Deployment/Console/Python Console: check "Add source roots to PYTHONPATH", press OK.
+- File/Settings/Project:.../Project Interpreter: choose ~\Anaconda2\python.exe, press OK.
+- Wait while PyCharm searches through the Python folders. (Status is in bottom bar of PyCharm.)
+- This can take a long time. You can look at code while this happens, but need to wait to run after it completes.
 - Right-click “frmMain.py” in the Project window under src\ui, choose “Debug frmMain”
 - Green “Play” button runs the last thing you chose to run, “Bug” button next to it runs in debug mode.
 
