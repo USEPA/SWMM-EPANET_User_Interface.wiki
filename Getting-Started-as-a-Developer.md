@@ -32,14 +32,6 @@ In this folder, find Anaconda Prompt, run it, and inside the command prompt:
 
 (needed for the script editor interface; this will also make sure ipython is installed)  
 
-    conda install -c https://conda.anaconda.org/trent pymsgbox  
-
-(needed by a demonstration plugin)  
-
-    pip install SWMM5  
-
-(needed to run SWMM5, see https://pypi.python.org/pypi/SWMM5)  
-
     pip install enum34  
 
 (We use Enum class which is new in Python 3, this is a version of it for Python 2.)  
@@ -52,10 +44,11 @@ Log in and choose whether to save your password or use a master password.
 Repository URL: https://github.com/USEPA/SWMM-EPANET_User_Interface.git  
 Directory: choose the parent directory to put the new directory in.  
 Directory Name: recommend leaving it as the default: SWMM-EPANET_User_Interface  
+Press Clone.
 Answer Yes when asked whether to open the directory.  
 If you do not see the project files, use View/Tool Windows/Project.  
-This is the latest release version. For the development version, find “Git: master” in the status bar in the lower right part of PyCharm, click it, choose origin/dev, “Checkout as new local branch”,
-Enter name of new branch: dev  
+This is the latest release version. For the development version, find “Git: master” in the status bar in the lower right part of PyCharm, click it, choose another branch such as origin/dev or origin/dev-ui, “Checkout as new local branch”,
+Enter name of new branch: keep the default name  
 OK  
 
 ## You can instead use git command line if you are not using PyCharm:
@@ -119,3 +112,6 @@ File/Settings/Project: SWMM/Project Interpreter:
     C:\OSGeo4W64\bin\python.exe
 
 (press OK)
+
+(Optional: pip install SWMM5
+ but it is not currently used, see https://pypi.python.org/pypi/SWMM5)  
