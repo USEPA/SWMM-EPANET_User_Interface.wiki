@@ -73,7 +73,7 @@ To start working on a new feature:
 - File/Settings/Project:.../Project Interpreter: choose ~\Anaconda2\python.exe (press OK)
 - Wait while PyCharm searches through the Python folders. (Status in bottom bar of PyCharm.)
 - This can take a long time. You can start looking at code while this completes.
-- Right-click “frmMain.py”in the Project window, choose “Debug frmMain”
+- Right-click “frmMain.py” in the Project window under src\ui, choose “Debug frmMain”
 - Green “Play” button runs the last thing you chose to run, “Bug” button next to it runs in debug mode.
 
 # THIS IS THE END OF INSTRUCTIONS FOR NORMAL DEVELOPMENT SETUP
