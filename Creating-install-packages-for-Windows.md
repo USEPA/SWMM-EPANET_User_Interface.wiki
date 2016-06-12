@@ -24,9 +24,8 @@ Edit the end of this file to comment out trying PySide, then import from PyQt4 d
 
     from PyQt4.QtGui import QApplication
 
-# We set "qt4_plugins" as only one path for Qt4 plugins
-QApplication.setLibraryPaths([os.path.abspath(d)])
-
+    # We set "qt4_plugins" as only one path for Qt4 plugins
+    QApplication.setLibraryPaths([os.path.abspath(d)])
 
 Edit the QT Console file Lib/site-packages/qtconsole/qt_loaders.py to insert "return True" at the top of the function has_binding. (Otherwise the checking it does will fail in the pyinstaller package and the program will not run.)
 
