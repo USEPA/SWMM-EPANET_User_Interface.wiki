@@ -47,11 +47,11 @@ For EPANET, these steps are similar:
     rmdir /S /Q build dist
     pyinstaller frmMainEPANET.spec
 
-At this point, the dist folder contains all that is needed to run the software, with the main executable named after the main form. Rename the main executable if desired, for example from frmMainSWMM.exe to SWMM-UI.exe.
+At this point, the dist\frmMain* folder contains all that is needed to run the software, with the main executable named after the main form.
 
-Remove any unnecessary libraries included by PyInstaller. For MTP 1 we were able to remove matplotlib, numpy, pandas, scipy, hdf5, alabaster, docutils, mpl-data, and sphynx from the package, shrinking it from 430 to 100 megabytes.
+Optional: Remove any unnecessary libraries included by PyInstaller. For MTP 1 we were able to remove matplotlib, numpy, pandas, scipy, hdf5, alabaster, docutils, mpl-data, and sphynx from the package, shrinking it from 430 to 100 megabytes. Be sure to test by running 
 
-The dist folder can be zipped up into an archive and sent to anyone running 64-bit Windows 7 or newer and they can unzip and run it. 
+The dist\frmMain* folder can be zipped up into an archive and sent to anyone running 64-bit Windows 7 or newer and they can unzip and run it. 
 
 For MTP 1, the additional step was taken of building an Inno Setup install package from this folder to make installation look more professional than just sending around a zip archive. Inno Setup is a free installer for Windows and is available at: 
 
