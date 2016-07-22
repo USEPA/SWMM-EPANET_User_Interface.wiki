@@ -49,7 +49,7 @@ For EPANET, these steps are similar:
 
 At this point, the dist\frmMain* folder contains all that is needed to run the software, with the main executable named after the main form.
 
-Optional: Remove any unnecessary libraries included by PyInstaller. For MTP 1 we were able to remove matplotlib, numpy, pandas, scipy, hdf5, alabaster, docutils, mpl-data, and sphynx from the package, shrinking it from 430 to 100 megabytes. Be sure to test by running 
+Optional: Remove any unnecessary libraries included by PyInstaller. For MTP 1 we were able to remove matplotlib, numpy, pandas, scipy, hdf5, alabaster, docutils, mpl-data, and sphynx from the package, shrinking it from 430 to 100 megabytes. 
 
 The dist\frmMain* folder can be zipped up into an archive and sent to anyone running 64-bit Windows 7 or newer and they can unzip and run it. 
 
