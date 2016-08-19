@@ -96,6 +96,8 @@ Create batch file ~\Anaconda2\Scripts\py_filter.bat containing one line:
 1 First, install QGIS using the OSGeo4W installer from: https://www.qgis.org/en/site/forusers/download.html
 1 Install in C:\OSGeo4W64 (adjust instructions below if not)
  Do not install SAGA or GRASS, only QGIS and its libraries.
+ In OSgeo4W Setup, select packages (command line utilities) python core, python tools, OSGeo4W setup, 
+ OSGeo4W shell, (desktop) qgis-full, (libs) setuptools
 1 In Control Panel/System/Advanced/Environment Variables/User, set some variables:
 
     OSGEO4W_ROOT=C:\OSGeo4W64
@@ -109,6 +111,7 @@ Open an OSGeo4W Shell, and in it:
 
     pip install qtconsole
     pip install enum34
+    pip install matplotlib --upgrade
 
 In PyCharm:  
 File/Settings/Project: SWMM/Project Interpreter:
