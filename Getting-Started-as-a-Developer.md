@@ -6,14 +6,14 @@ https://git-scm.com/downloads
 https://www.jetbrains.com/pycharm/
 This is the recommended development environment, but you can use your favorite Python development environment.
 
-1 Install QGIS using the OSGeo4W installer from: https://www.qgis.org/en/site/forusers/download.html
+1. Install QGIS using the OSGeo4W installer from: https://www.qgis.org/en/site/forusers/download.html
 
-1 Install in C:\OSGeo4W64 (adjust instructions below if not)
+1. Install in C:\OSGeo4W64 (adjust instructions below if not)
     Do not install SAGA or GRASS, only QGIS and its libraries.
     In OSgeo4W Setup, select packages (command line utilities) python core, python tools, OSGeo4W setup, 
     OSGeo4W shell, (desktop) qgis-full, (libs) setuptools
 
-1 In Control Panel/System/Advanced/Environment Variables/User, set some variables:
+1. In Control Panel/System/Advanced/Environment Variables/User, set some variables:
 
     OSGEO4W_ROOT=C:\OSGeo4W64
     QGIS=C:\OSGeo4W64\apps\qgis
@@ -22,17 +22,17 @@ This is the recommended development environment, but you can use your favorite P
     PYTHONHOME=C:\OSGeo4W64\apps\Python27
     PYTHONPATH=C:\OSGeo4W64\apps\qgis\python
 
-1 Download NumPy:
+1. Download NumPy:
     http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
     get the latest numpy+mkl that has cp27 and win_amd64 in the file name, for example:
     numpy-1.11.1+mkl-cp27-cp27m-win_amd64.whl
 
-1 Download SciPy:
+1. Download SciPy:
     http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy
     get the latest scipy that has cp27 and win_amd64 in the file name, for example:
     scipy-0.18.0-cp27-cp27m-win_amd64.whl
 
-1 Open an OSGeo4W Shell, and in it:
+1. Open an OSGeo4W Shell, and in it:
 
     python -m pip install --upgrade pip
     pip install qtconsole
