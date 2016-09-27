@@ -8,9 +8,9 @@ This is the recommended development environment, but you can use your favorite P
 
 1 Install QGIS using the OSGeo4W installer from: https://www.qgis.org/en/site/forusers/download.html
 1 Install in C:\OSGeo4W64 (adjust instructions below if not)
- Do not install SAGA or GRASS, only QGIS and its libraries.
- In OSgeo4W Setup, select packages (command line utilities) python core, python tools, OSGeo4W setup, 
- OSGeo4W shell, (desktop) qgis-full, (libs) setuptools
+* Do not install SAGA or GRASS, only QGIS and its libraries.
+* In OSgeo4W Setup, select packages (command line utilities) python core, python tools, OSGeo4W setup, 
+* OSGeo4W shell, (desktop) qgis-full, (libs) setuptools
 1 In Control Panel/System/Advanced/Environment Variables/User, set some variables:
 
     OSGEO4W_ROOT=C:\OSGeo4W64
