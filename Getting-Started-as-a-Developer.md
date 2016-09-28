@@ -29,12 +29,12 @@ This is the recommended development environment, but you can use your favorite P
 
 1. In Control Panel/System/Advanced/Environment Variables/User, set some variables:
 
-    OSGEO4W_ROOT=C:\OSGeo4W64
-    QGIS=C:\OSGeo4W64\apps\qgis
-    QGIS_PREFIX_PATH=C:\OSGeo4W64\apps\qgis
-    PATH=C:\OSGeo4W64\bin;C:\OSGeo4W64\apps\qgis\bin
-    PYTHONHOME=C:\OSGeo4W64\apps\Python27
-    PYTHONPATH=C:\OSGeo4W64\apps\qgis\python
+    OSGEO4W_ROOT=C:\OSGeo4W64  
+    QGIS=C:\OSGeo4W64\apps\qgis  
+    QGIS_PREFIX_PATH=C:\OSGeo4W64\apps\qgis  
+    PATH=C:\OSGeo4W64\bin;C:\OSGeo4W64\apps\qgis\bin  
+    PYTHONHOME=C:\OSGeo4W64\apps\Python27  
+    PYTHONPATH=C:\OSGeo4W64\apps\qgis\python  
 
 1. NumPy and SciPy are not correctly installed by the default pip commands, so they need special steps:
     Download NumPy as a package from:
