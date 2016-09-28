@@ -15,7 +15,7 @@ This is the recommended development environment, but you can use your favorite P
 1. Run the installer and choose "Advanced Install" then "Install from Internet"
 
 1. Root Directory: C:\OSGeo4W64 (adjust instructions below if not) and "Install For All Users".
-    Optionally allow it to "Create icon on Desktop" and "Add icon to Start Menu"
+    Allow it to "Create icon on Desktop" and "Add icon to Start Menu"
 
 1. Local Package Directory and Start menu name: the defaults are fine.
 
@@ -23,9 +23,9 @@ This is the recommended development environment, but you can use your favorite P
 
 1. Choose a Download Site: select the first site on the list if it is not already selected.
 
-1. Select Packages: For many of these there is a -dev version also available that you do not want. In command line utilities, select: python core, python tools, setup, shell. In desktop, select qgis-full. In libs, choose gdal-filegdb and setuptools.
+1. Select Packages: (Note: for some packages there is a -dev version also available that you do not want.) In command line utilities, select: python core, python tools, setup, shell. In desktop, select qgis-full. In libs, choose gdal-filegdb and setuptools.
 
-1. The next step will warn that additional packages that need to be installed. Make sure "Install these packages" is selected, press Next, agree to several licenses, then wait a while for all the parts to be downloaded and installed.
+1. The next step will warn that additional packages need to be installed. Make sure "Install these packages" is selected, press Next, agree to several licenses, then wait a while for all the parts to be downloaded and installed.
 
 1. In Control Panel/System/Advanced/Environment Variables/User, set some variables:
 
@@ -36,17 +36,18 @@ This is the recommended development environment, but you can use your favorite P
     PYTHONHOME=C:\OSGeo4W64\apps\Python27
     PYTHONPATH=C:\OSGeo4W64\apps\qgis\python
 
-1. Download NumPy:
+1. NumPy and SciPy are not correctly installed by the default pip commands, so they need special steps:
+    Download NumPy as a package from:
     http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
     get the latest numpy+mkl that has cp27 and win_amd64 in the file name, for example:
     numpy-1.11.1+mkl-cp27-cp27m-win_amd64.whl
 
-1. Download SciPy:
+1. Download SciPy as a package from:
     http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy
     get the latest scipy that has cp27 and win_amd64 in the file name, for example:
     scipy-0.18.0-cp27-cp27m-win_amd64.whl
 
-1. Open an OSGeo4W Shell, and in it:
+1. Open an OSGeo4W Shell using the icon the installer created on the desktop, and in it:
 
     python -m pip install --upgrade pip
     pip install qtconsole
@@ -55,8 +56,8 @@ This is the recommended development environment, but you can use your favorite P
     It is fine if the following two uninstall commands fail:
     pip uninstall numpy
     pip uninstall scipy
-    pip install numpy-file-downloaded-above.whl
-    pip install scipy-file-downloaded-above.whl
+    pip install numpy- filename downloaded above.whl
+    pip install scipy- filename downloaded above.whl
 
 # Get source code from GitHub
 ## Using PyCharm:
