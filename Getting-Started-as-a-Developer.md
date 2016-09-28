@@ -47,7 +47,7 @@ This is the recommended development environment, but you can use your favorite P
     get the latest scipy that has cp27 and win_amd64 in the file name, for example:
     scipy-0.18.0-cp27-cp27m-win_amd64.whl
 
-1. Open an OSGeo4W Shell using the icon the installer created on the desktop, and in it:  
+1. Open an OSGeo4W Shell using the icon the installer created on the desktop. Ignore insecure platform warnings and issue the following commands:  
 python -m pip install --upgrade pip  
 pip install qtconsole  
 pip install enum34  
