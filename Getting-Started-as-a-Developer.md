@@ -27,7 +27,7 @@ This is the recommended development environment, but you can use your favorite P
 
 1. The next step will warn that additional packages need to be installed. Make sure "Install these packages" is selected, press Next, agree to several licenses, then wait a while for all the parts to be downloaded and installed.
 
-1. In Control Panel/System/Advanced/Environment Variables/User, set some variables:
+1. In Control Panel/System/Advanced/Environment Variables/User, set some variables: (Note: PATH will likely already have a value. You can keep this value by putting the new value first, then a semicolon, then the existing value. Remove any existing parts of the path that reference Anaconda or Python.)
 
     OSGEO4W_ROOT=C:\OSGeo4W64  
     QGIS=C:\OSGeo4W64\apps\qgis  
