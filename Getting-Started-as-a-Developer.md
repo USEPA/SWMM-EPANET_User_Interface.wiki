@@ -17,7 +17,7 @@ This is the recommended development environment, but you can use your favorite P
 1. Root Directory: C:\OSGeo4W64 (adjust instructions below if not) and "Install For All Users".
     Allow it to "Create icon on Desktop" and "Add icon to Start Menu"
 
-1. Local Package Directory and Start menu name: the defaults are fine.
+1. Local Package Directory: C:\OSGeo4W64\Temp  Start menu name: the default is fine.
 
 1. Select Your Internet Connection: probably "Direct Connection" or consult your local computer support.
 
