@@ -8,12 +8,24 @@ https://git-scm.com/downloads
 https://www.jetbrains.com/pycharm/
 This is the recommended development environment, but you can use your favorite Python development environment.
 
-1. Install QGIS using the OSGeo4W installer from: https://www.qgis.org/en/site/forusers/download.html
+# Install QGIS #
 
-1. Install in C:\OSGeo4W64 (adjust instructions below if not)  
-    Do not install SAGA or GRASS, only QGIS and its libraries.  
-    In OSgeo4W Setup, select packages (command line utilities) python core, python tools, OSGeo4W setup, 
-    OSGeo4W shell, (desktop) qgis-full, (libs) setuptools
+1. Visit https://www.qgis.org/en/site/forusers/download.html and under "For Advanced Users" get the OSGeo4W Network Installer (64 bit)
+
+1. Run the installer and choose "Advanced Install" then "Install from Internet"
+
+1. Root Directory: C:\OSGeo4W64 (adjust instructions below if not) and "Install For All Users".
+    Optionally allow it to "Create icon on Desktop" and "Add icon to Start Menu"
+
+1. Local Package Directory and Start menu name: the defaults are fine.
+
+1. Select Your Internet Connection: probably "Direct Connection" or consult your local computer support.
+
+1. Choose a Download Site: select the first site on the list if it is not already selected.
+
+1. Select Packages: For many of these there is a -dev version also available that you do not want. In command line utilities, select: python core, python tools, setup, shell. In desktop, select qgis-full. In libs, choose gdal-filegdb and setuptools.
+
+1. The next step will warn that additional packages that need to be installed. Make sure "Install these packages" is selected, press Next, agree to several licenses, then wait a while for all the parts to be downloaded and installed.
 
 1. In Control Panel/System/Advanced/Environment Variables/User, set some variables:
 
