@@ -44,4 +44,4 @@ Deleting an item from the model and from the map is a similar operation:
 
 Moving an item or editing other aspects of it can be handled similarly.
 
-It would be possible to use the QGIS undo framework in some limited situations, but it is limited to keeping track of edits to one layer and is not easy to synchronize with edits to model elements. It seems more straightforward to use the approach described above.
+The QGIS undo framework is available to us, but it is limited to keeping track of edits to one layer and is not easy to synchronize with edits to model elements. It seems more straightforward to use the approach described above.
