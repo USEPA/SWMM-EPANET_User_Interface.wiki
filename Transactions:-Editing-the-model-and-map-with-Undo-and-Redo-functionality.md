@@ -2,7 +2,7 @@ Some editing operations affect both the model state and the visual objects displ
 
 We have identified David Townshend's Undo Framework for Python as a promising building block of these operations: https://bitbucket.org/aquavitae/undo Documentation of how this framework is used can be found at: http://undo.readthedocs.io/en/latest/
 
-A first draft implementation of an "undoable" add_item operation appears below. This method starts with the decorator "@undoable" to identify it to the framework. The code adds the new item to the appropriate project section, refreshes the list of items displayed on the main form, refreshes the map, then "yield" tells it the operation in complete and gives it a label
+A first draft implementation of an "undoable" add_item operation appears below. This method starts with the decorator "@undoable" to identify it to the framework. The method adds a new item to the appropriate project section, refreshes the list of items displayed on the main form, refreshes the map, then "yield" tells it the operation in complete and gives it a label for ease of identifying operations in the undo queue. Code after the "yield" is run only when an "undo" is requested. In this first draft, the entire map is rebuilt during each operation. An optimization would be to rebuild only the layer or item that has been affected.
 
     @undoable
     def add_item(self, new_item, section_name):
@@ -20,3 +20,22 @@ A first draft implementation of an "undoable" add_item operation appears below. 
         self.list_objects()
         if hasattr(self, "model_layers"):
             self.model_layers.create_layers_from_project(self.project)
+
+Deleting an item from the model and from the map is a similar operation:
+
+    @undoable
+    def delete_item(self, item, section_name):
+        section = self.project.find_section(section_name)
+        section.value.remove(item)
+
+        self.list_objects()
+        if hasattr(self, "model_layers"):
+            self.model_layers.create_layers_from_project(self.project)
+        yield "Remove " + str(item)
+        # Undo section
+        section.value.append(item)
+        self.list_objects()
+        if hasattr(self, "model_layers"):
+            self.model_layers.create_layers_from_project(self.project)
+
+Moving an item or editing other aspects of it can be handled similarly.
