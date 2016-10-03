@@ -1,0 +1,22 @@
+Some editing operations affect both the model state and the visual objects displayed on the map. These operations include adding and removing visual objects from the model and changing the coordinates of an object (moving it.)
+
+We have identified David Townshend's Undo Framework for Python as a promising building block of these operations: https://bitbucket.org/aquavitae/undo Documentation of how this framework is used can be found at: http://undo.readthedocs.io/en/latest/
+
+A first draft implementation of an "undoable" add_item operation appears below. This method starts with the decorator "@undoable" to identify it to the framework. The code adds the new item to the appropriate project section, refreshes the list of items displayed on the main form, refreshes the map, then "yield" tells it the operation in complete and gives it a label
+
+    @undoable
+    def add_item(self, new_item, section_name):
+        section = self.project.find_section(section_name)
+        if len(section.value) == 0:
+            section.value = list(new_item)
+        else:
+            section.value.append(new_item)
+        self.list_objects()  # Refresh the list of items on the form
+        if hasattr(self, "model_layers"):
+            self.model_layers.create_layers_from_project(self.project)
+        yield "Add " + str(new_item)
+        # Undo section
+        section.value.remove(new_item)
+        self.list_objects()
+        if hasattr(self, "model_layers"):
+            self.model_layers.create_layers_from_project(self.project)
