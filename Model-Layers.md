@@ -1,8 +1,7 @@
-The current implementation creates a separate QGIS map layer for each different type of visual model object. This is managed by a small ModelLayers class which has SWMM and EPANET-specific variants.
+The current implementation creates a separate QGIS map layer for each different type of visual model object. This is managed by a small ModelLayers class which has SWMM and EPANET-specific variants. Here is an excerpt of the SWMM version:
 
 class ModelLayersSWMM(ModelLayers):
     def create_layers_from_project(self, project):
-        ModelLayers.create_layers_from_project(self, project)
         addCoordinates = self.map_widget.addCoordinates
         addLinks = self.map_widget.addLinks
 
@@ -28,3 +27,9 @@ class ModelLayersSWMM(ModelLayers):
         self.all_layers = [self.raingages, self.labels, self.subcatchments]
         self.all_layers.extend(self.nodes_layers)
         self.all_layers.extend(self.links_layers)
+
+This strategy maintains a 1:1 mapping between groups of model objects in the input and map layers and also has lists of similar layers like nodes_layers to make it convenient to iterate through all of the QGIS node layers and/or node features.
+
+On the input side, different kinds of model nodes (or links) are very different from each other with different properties. On the output side, all nodes (or links) are more similar to each other since they all have the same output values available.
+
+A redesign could be done that would group all nodes into one layer and all links into another layer. 
