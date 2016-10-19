@@ -2,7 +2,7 @@
 
 pip install pyinstaller
 
-Edit a file to make PyInstaller set the correct api version: In the Python installation folder (for example OSGeo4W64/apps/Python27) in Lib/site-packages/PyInstaller/loader/rthooks, edit the file pyi_rth_qt4plugins.py.
+Edit a file to make PyInstaller set the correct api version: In the Python installation folder (for example OSGeo4W64\apps\Python27) in Lib\site-packages\PyInstaller\loader\rthooks, edit the file pyi_rth_qt4plugins.py.
 
 After the lines:
 
@@ -15,6 +15,11 @@ Insert the following lines:
     import sip
     sip.setapi("QString", 2)
     sip.setapi("QVariant", 2)
+    sip.setapi("QDate", 2)
+    sip.setapi("QDateTime", 2)
+    sip.setapi("QTextStream", 2)
+    sip.setapi("QTime", 2)
+    sip.setapi("QUrl", 2)
 
 Edit the end of this file to comment out trying PySide, then import from PyQt4 differently:
 
@@ -27,9 +32,11 @@ Edit the end of this file to comment out trying PySide, then import from PyQt4 d
     # We set "qt4_plugins" as only one path for Qt4 plugins
     QApplication.setLibraryPaths([os.path.abspath(d)])
 
-Edit the QT Console file Lib/site-packages/qtconsole/qt_loaders.py to insert "return True" at the top of the function has_binding. (Otherwise the checking it does will fail in the pyinstaller package and the program will not run.)
+Edit the QT Console file Lib\site-packages\qtconsole\qt_loaders.py to insert "return True" at the top of the function has_binding. (Otherwise the checking it does will fail in the pyinstaller package and the program will not run.)
 
 The source code needs to be checked out of GitHub. These instructions assume it is checked out into ~\SWMM-EPANET_User_Interface, a folder that contains, among other things, a folder named src. In place of the tilde at the beginning, use the full path while following these instructions.
+
+Edit the pyinstaller specification file ~\SWMM-EPANET_User_Interface\src\ui\SWMM\frmMainSWMM.spec (or EPANET\frmMainEPANET.spec) to change pathex to match where Lib\site-packages and ~\SWMM-EPANET_User_Interface\ are on your computer.
 
 In a command prompt, first be sure the full path to the src folder is first in PYTHONPATH environment variable, followed by where Python is installed, for example:
 
