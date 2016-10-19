@@ -2,7 +2,7 @@
 
 pip install pyinstaller
 
-Edit a file to make PyInstaller set the correct api version: In the Python installation folder (for example Anaconda2 or OSGeo4W64/apps/Python27) in Lib/site-packages/PyInstaller/loader/rthooks, edit the file pyi_rth_qt4plugins.py.
+Edit a file to make PyInstaller set the correct api version: In the Python installation folder (for example OSGeo4W64/apps/Python27) in Lib/site-packages/PyInstaller/loader/rthooks, edit the file pyi_rth_qt4plugins.py.
 
 After the lines:
 
@@ -33,7 +33,7 @@ The source code needs to be checked out of GitHub. These instructions assume it 
 
 In a command prompt, first be sure the full path to the src folder is first in PYTHONPATH environment variable, followed by where Python is installed, for example:
 
-    set PYTHONPATH=~\SWMM-EPANET_User_Interface\src;C:\....\Anaconda2
+    set PYTHONPATH=~\SWMM-EPANET_User_Interface\src;C:\OSGeo4W64\apps\qgis\python;C:\OSGeo4W64\apps\qgis\python\plugins;C:\OSGeo4W64\apps\Python27\DLLs;C:\OSGeo4W64\apps\Python27;C:\OSGeo4W64\apps\Python27\lib;C:\OSGeo4W64\apps\Python27\lib\site-packages
 
 Next, change into the directory containing the model-specific main form, remove any previously created package, and run pyinstaller. For SWMM:
 
