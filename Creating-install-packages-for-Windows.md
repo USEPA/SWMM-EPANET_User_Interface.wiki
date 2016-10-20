@@ -38,7 +38,7 @@ The source code needs to be checked out of GitHub. These instructions assume it 
 
 Edit the pyinstaller specification file ~\SWMM-EPANET_User_Interface\src\ui\SWMM\frmMainSWMM.spec (or EPANET\frmMainEPANET.spec) to change pathex to match where Lib\site-packages and ~\SWMM-EPANET_User_Interface\ are on your computer.
 
-In a command prompt, first be sure the full path to the src folder is first in PYTHONPATH environment variable, followed by where Python is installed, for example:
+Open an OSGeo4W64 Shell. Make sure the full path to the src folder is first in PYTHONPATH environment variable, followed by where Python is installed, for example:
 
     set PYTHONPATH=~\SWMM-EPANET_User_Interface\src;C:\OSGeo4W64\apps\qgis\python;C:\OSGeo4W64\apps\qgis\python\plugins;C:\OSGeo4W64\apps\Python27\DLLs;C:\OSGeo4W64\apps\Python27;C:\OSGeo4W64\apps\Python27\lib;C:\OSGeo4W64\apps\Python27\lib\site-packages
 
