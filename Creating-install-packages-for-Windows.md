@@ -36,7 +36,7 @@ Edit the QT Console file Lib\site-packages\qtconsole\qt_loaders.py to insert "re
 
 The source code needs to be checked out of GitHub. These instructions assume it is checked out into ~\SWMM-EPANET_User_Interface, a folder that contains, among other things, a folder named src. In place of the tilde at the beginning, use the full path while following these instructions.
 
-Edit the pyinstaller specification file ~\SWMM-EPANET_User_Interface\src\ui\SWMM\frmMainSWMM.spec (or EPANET\frmMainEPANET.spec) to change pathex to match where Lib\site-packages and ~\SWMM-EPANET_User_Interface\ are on your computer.
+Edit the pyinstaller specification file ~\SWMM-EPANET_User_Interface\src\ui\SWMM\frmMainSWMM.spec (or EPANET\frmMainEPANET.spec) in two places. First, at the top, change pathex to match where Lib\site-packages and ~\SWMM-EPANET_User_Interface\ are on your computer, then, near the bottom, make sure the pybin = '/OSGeo4W64/bin/' matches where the DLLs listed are located.
 
 Open an OSGeo4W64 Shell. Make sure the full path to the src folder is first in PYTHONPATH environment variable, followed by where Python is installed, for example:
 
@@ -54,13 +54,18 @@ For EPANET, these steps are similar:
     rmdir /S /Q build dist
     pyinstaller frmMainEPANET.spec
 
-At this point, the dist\frmMain* folder contains all that is needed to run the software, with the main executable named after the main form.
+This will take some time to complete and it will create two folders: build and dist. The build folder can be ignored or deleted. The dist folder contains one folder which has all that is needed to run the software, with the main executable named after the main form. For SWMM, this folder will be SWMM-EPANET_User_Interface\src\ui\SWMM\dist\SWMM-UI, for EPANET it will be SWMM-EPANET_User_Interface\src\ui\EPANET\dist\EPANET-UI. The next steps call this folder *-UI. Copy a few additional items into this folder before proceeding:
 
-Optional: Remove any unnecessary libraries included by PyInstaller. For MTP 1 we were able to remove matplotlib, numpy, pandas, scipy, hdf5, alabaster, docutils, mpl-data, and sphynx from the package, shrinking it from 430 to 100 megabytes. 
+copy C:\OSGeo4W64\apps\qgis-dev\resources folder into *-UI as a new folder: resources
+copy the files in C:\OSGeo4W64\apps\qgis-dev\plugins folder into *-UI\plugins. There is already a plugins folder here and you are adding plugins to it.
+
+Test by running this executable. If you are very fortunate, the main window of the application will open. 
+
+Optional: Remove any unnecessary libraries included by PyInstaller. Sometimes PyInstaller includes more than the application needs. After removing libraries that seem unnecessary, test all of the features of the application to make sure everything still works.
 
 The dist\frmMain* folder can be zipped up into an archive and sent to anyone running 64-bit Windows 7 or newer and they can unzip and run it. 
 
-For MTP 1, the additional step was taken of building an Inno Setup install package from this folder to make installation look more professional than just sending around a zip archive. Inno Setup is a free installer for Windows and is available at: 
+For user convenience, the additional step can be taken of building an Inno Setup install package from this folder. Inno Setup is a free installer for Windows and is available at: 
 
 http://www.jrsoftware.org/isinfo.php
 
