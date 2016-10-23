@@ -54,11 +54,7 @@ For EPANET, these steps are similar:
     rmdir /S /Q build dist
     pyinstaller frmMainEPANET.spec
 
-This will take some time to complete and it will create two folders: build and dist. The build folder can be ignored or deleted. The dist folder contains one folder which has all that is needed to run the software, with the main executable named after the main form. For SWMM, this folder will be SWMM-EPANET_User_Interface\src\ui\SWMM\dist\SWMM-UI, for EPANET it will be SWMM-EPANET_User_Interface\src\ui\EPANET\dist\EPANET-UI. The next steps call this folder *-UI. Copy a few additional items into this folder before proceeding:
-
-copy C:\OSGeo4W64\apps\Python27\Lib\site-packages\dateutil\zoneinfo into *-UI\dateutil\zoneinfo. (The most convenient way to do this is to copy the dateutil folder into *-UI, then delete everything in it other than the zoneinfo folder.)
-copy C:\OSGeo4W64\apps\qgis-dev\resources folder into *-UI as a new folder: resources
-copy the files in C:\OSGeo4W64\apps\qgis-dev\plugins folder into *-UI\plugins. There is already a plugins folder here and you are adding plugins to it.
+It is normal for there to be several warnings, including libzmq not found. This will take some time to complete and it will create two folders: build and dist. The build folder can be ignored or deleted. The dist folder contains one folder which has all that is needed to run the software, with the main executable named after the main form. For SWMM, this folder will be SWMM-EPANET_User_Interface\src\ui\SWMM\dist\SWMM-UI, for EPANET it will be SWMM-EPANET_User_Interface\src\ui\EPANET\dist\EPANET-UI. The next steps call this folder *-UI. Copy a few additional items into this folder before proceeding:
 
 Test by running the executable SWMM-UI.exe or EPANET-UI.exe. If you are very fortunate, the main window of the application will open. 
 
