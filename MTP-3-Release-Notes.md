@@ -18,15 +18,15 @@ The following new capabilities are included in this release:
  - When adding a SWMM subcatchment, left click to add each vertex, then right click to finish.
  - Moving, adding, and deleting objects can be undone using Edit/Undo (Ctrl-Z)
 * GIS functionalities:
- — Import/Export, allowing the import of GIS data from a GIS file into the model data structure and export from the model data structure into a GIS file.
- — Rendering, providing map displays with options for rendering features by color, line style, thickness, etc. for rendering model results on the map.
- — Interactions, including pan, zoom in, zoom out, draw at full extent, and set reference coordinates and distance units.
- — Print Map (currently prints to graphics file only)
- — Map Bounds Editing:  The UIs will provide a means for editing the X and Y coordinates of the map’s bounding rectangle as well as distance units.
- — Subcatchment Polygon Editing, allowing adding, removing and editing the X and Y coordinates for each vertex of the subcatchment polygons. (Applies to SWMM UI only as subcatchments are not applicable to EPANET).
- — Node coordinate editing
- — Map labeling, providing a means for adding, removing and editing the X and Y coordinates and text of map labels.
- — Map backdrop setting: add a GIS layer by dragging a file (e.g. Shapefile, GeoJSON) onto the map
+ - Import/Export, allowing the import of GIS data from a GIS file into the model data structure and export from the model data structure into a GIS file.
+ - Rendering, providing map displays with options for rendering features by color, line style, thickness, etc. for rendering model results on the map.
+ - Interactions, including pan, zoom in, zoom out, draw at full extent, and set reference coordinates and distance units.
+ - Print Map (currently prints to graphics file only)
+ - Map Bounds Editing:  The UIs will provide a means for editing the X and Y coordinates of the map’s bounding rectangle as well as distance units.
+ - Subcatchment Polygon Editing, allowing adding, removing and editing the X and Y coordinates for each vertex of the subcatchment polygons. (Applies to SWMM UI only as subcatchments are not applicable to EPANET).
+ - Node coordinate editing
+ - Map labeling, providing a means for adding, removing and editing the X and Y coordinates and text of map labels.
+ - Map backdrop setting: add a GIS layer by dragging a file (e.g. Shapefile, GeoJSON) onto the map
 * Edit all project sections of both models
 * Reports and graphs for SWMM output:
  - Profile Plot (from Bryant McDonnell)
