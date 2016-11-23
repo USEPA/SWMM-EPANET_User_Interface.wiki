@@ -1,3 +1,5 @@
+These instructions are not current. Even if these steps still work, they will not include QGIS functionality. See the other page for the currently recommended: https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/Getting-Started-as-a-Developer
+
 Windows is the original development platform and is the one documented here. If you are developing on another platform, please use these instructions as a starting point and share with us the particular steps needed on your platform.
 
 # Install software to access GitHub #
