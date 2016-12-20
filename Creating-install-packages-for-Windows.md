@@ -46,7 +46,7 @@ Next, change into the directory containing the model-specific main form, remove 
 
     cd SWMM-EPANET_User_Interface\src\ui\SWMM
     rmdir /S /Q build dist
-    pyinstaller frmMainSWMM.spec
+    pyinstaller frmMainSWMM.spec --clean
 
 For EPANET, these steps are similar:
 
@@ -56,11 +56,13 @@ For EPANET, these steps are similar:
 
 It is normal for there to be several warnings, including libzmq not found. This will take some time to complete and it will create two folders: build and dist. The build folder can be ignored or deleted. The dist folder contains one folder which has all that is needed to run the software, with the main executable named after the main form. For SWMM, this folder will be SWMM-EPANET_User_Interface\src\ui\SWMM\dist\SWMM-UI, for EPANET it will be SWMM-EPANET_User_Interface\src\ui\EPANET\dist\EPANET-UI. The next steps call this folder *-UI. Copy a few additional items into this folder before proceeding:
 
-Test by running the executable SWMM-UI.exe or EPANET-UI.exe. If you are very fortunate, the main window of the application will open. 
+Test by running the executable SWMM-UI.exe or EPANET-UI.exe. If you are very fortunate, the main window of the application will open.
+
+If the installed version has a side-by-side error, rebuild the package and add --clean to the end of the pyinstaller command. This clears out pyinstaller's cache which may contain stale items.
 
 Optional: Remove any unnecessary libraries included by PyInstaller. Sometimes PyInstaller includes more than the application needs. After removing libraries that seem unnecessary, test all of the features of the application to make sure everything still works.
 
-The dist\frmMain* folder can be zipped up into an archive and sent to anyone running 64-bit Windows 7 or newer and they can unzip and run it. 
+The dist\frmMain* folder can be zipped up into an archive and sent to anyone running 64-bit Windows 7 or newer and they can unzip and run it. (See also the Inno Setup configuration file described below for additional files that are included in the provided packages.)
 
 For user convenience, the additional step can be taken of building an Inno Setup install package from this folder. Inno Setup is a free installer for Windows and is available at: 
 
