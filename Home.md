@@ -4,4 +4,6 @@ Popular topics:
 
 [Getting Started as a Developer](https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/Getting-Started-as-a-Developer)
 
+[System Design Overview](https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/System-Design-Overview)
+
 [Related Projects and Resources](https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/Related-Projects-and-Resources)
