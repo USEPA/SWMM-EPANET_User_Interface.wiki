@@ -23,7 +23,7 @@ This is the recommended development environment, but you can use your favorite P
 
 1. Choose a Download Site: select the first site on the list if it is not already selected.
 
-1. Select Packages: (Note: for some packages there is a -dev version also available that you do not want.) In command line utilities, select: **python-core, python-tools. python-tcltk, setup, shell**. In desktop, select **qgis-full**. In libs, choose **gdal-filegdb** and **setuptools**.
+1. Select Packages: (Note: for some packages there is a -dev version also available that you do not want.) In command line utilities, select: **python-core, python-tools. python-tcltk, setup, shell**. In desktop, select **qgis-full**. In libs, choose **gdal-filegdb**, **python-devel** and **setuptools**.
 
 1. The next step will warn that additional packages need to be installed. Make sure "Install these packages" is selected, press Next, agree to several licenses, then wait a while for all the parts to be downloaded and installed.
 
