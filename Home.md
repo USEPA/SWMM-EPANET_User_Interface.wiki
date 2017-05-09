@@ -1,6 +1,6 @@
 Popular topics:
 
-[Latest Release Notes](https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/MTP-3-Release-Notes)
+[Latest Release Notes](https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/MTP-4-Release-Notes)
 
 [Getting Started as a Developer](https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/Getting-Started-as-a-Developer)
 
