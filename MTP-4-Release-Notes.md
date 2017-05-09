@@ -10,6 +10,7 @@ The main improvements in this release:
     - More stable workflow for creating and editing projects
     - More stable GIS functions and support more use cases
     - Support more Windows operating systems (7, 8, and 10)
+    - Smaller install package
 
     Main improvement in GIS functionalities:
     - Stability of map object interactions during model creating and editing.
