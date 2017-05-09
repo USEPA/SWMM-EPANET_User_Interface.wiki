@@ -6,23 +6,24 @@ This MTP (Minimum Testable Product) is released for beta testing of general func
 
 The main improvements in this release:
 
-    More stable map display of model objects
-    More stable workflow for creating and editing projects
-    More stable GIS functions and support more use cases
-    Support more Windows operating systems (7, 8, and 10)
+    - More stable map display of model objects
+    - More stable workflow for creating and editing projects
+    - More stable GIS functions and support more use cases
+    - Support more Windows operating systems (7, 8, and 10)
 
     Main improvement in GIS functionalities:
-    Stability of map object interactions during model creating and editing.
-    Create a model network via import of GeoJson GIS data of different types of model objects. One GeoJson file can contain multiple model objects and their key attributes.
-    Translate existing model's map coordinates into a projected coordinate system and recalculate model object physical dimensions automatically.
-    Subcatchment vertex editing with undo/redo capability
-    Allows zoom-to-layer function
+    - Stability of map object interactions during model creating and editing.
+    - Create a model network via import of GeoJson GIS data of different types of model objects. One GeoJson file can contain multiple model objects and their key attributes.
+    - Translate existing model's map coordinates into a projected coordinate system and recalculate model object physical dimensions automatically.
+    - Subcatchment vertex editing with undo/redo capability
+    - Allows zoom-to-layer function
     
 ### Installation Instructions
 
 Windows (64-bit) installation packages for SWMM and EPANET can be obtained from the following links:
-https://github.com/USEPA/SWMM-EPANET_User_Interface/releases/download/MTP4/EPANET-UI-MTP4.zip
-https://github.com/USEPA/SWMM-EPANET_User_Interface/releases/download/MTP4/SWMM-UI-MTP4.zip
+
+- https://github.com/USEPA/SWMM-EPANET_User_Interface/releases/download/MTP4/EPANET-UI-MTP4.zip
+- https://github.com/USEPA/SWMM-EPANET_User_Interface/releases/download/MTP4/SWMM-UI-MTP4.zip
 
 Unzip to arrive at installer executables: EPANET-UI_MTP4.exe and SWMM-UI-MTP4.exe
 
