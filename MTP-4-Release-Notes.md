@@ -28,6 +28,11 @@ Windows (64-bit) installation packages for SWMM and EPANET can be obtained from 
 
 Unzip to arrive at installer executables: EPANET-UI_MTP4.exe and SWMM-UI-MTP4.exe
 
+Modeling related files in the package:
+- examples: this directory contains the sample model input files. Under the 'import_gis' sub folder, sample GeoJson data files are located that can be imported into the software to form a complete model network.
+- scripts: this directory contains example python script that shows how to access model objects during an active session.
+
+
 ### Test Sequences and Results
 
 Unit tests are provided in the folder test/core/swmm and test/core/epanet.  To run these tests, run the python script test_all within each folder. User interface tests are available in test/ui. A full testing report is available at:
