@@ -18,4 +18,28 @@ The main improvements in this release:
     Subcatchment vertex editing with undo/redo capability
     Allows zoom-to-layer function
     
+### Installation Instructions
+
+Windows (64-bit) installation packages for SWMM and EPANET can be obtained from the following links:
+https://github.com/USEPA/SWMM-EPANET_User_Interface/releases/download/MTP4/EPANET-UI-MTP4.zip
+https://github.com/USEPA/SWMM-EPANET_User_Interface/releases/download/MTP4/SWMM-UI-MTP4.zip
+
+Unzip to arrive at installer executables: EPANET-UI_MTP4.exe and SWMM-UI-MTP4.exe
+
+### Test Sequences and Results
+
+Unit tests are provided in the folder test/core/swmm and test/core/epanet.  To run these tests, run the python script test_all within each folder. User interface tests are available in test/ui. A full testing report is available at:
+
+https://cdn.rawgit.com/USEPA/SWMM-EPANET_User_Interface/master/doc/EPATestingReport_MTP2.docx
+
+### System Documentation
+
+System documentation including class diagrams can be found here:
+
+https://cdn.rawgit.com/USEPA/SWMM-EPANET_User_Interface/master/doc/Doxygen/html/index.html
+
+### Known Limitations
+
+The installation packages run only on 64-bit Windows computers. 
+
     
