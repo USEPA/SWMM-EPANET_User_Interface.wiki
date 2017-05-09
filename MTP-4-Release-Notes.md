@@ -13,7 +13,7 @@ The main improvements in this release:
     - Smaller install package
 
     Main improvement in GIS functionalities:
-    - Stability of map object interactions during model creating and editing.
+    - Stability of map object interactions during model creation and editing.
     - Create a model network via import of GeoJson GIS data of different types of model objects. One GeoJson file can contain multiple model objects and their key attributes.
     - Translate existing model's map coordinates into a projected coordinate system and recalculate model object physical dimensions automatically.
     - Subcatchment vertex editing with undo/redo capability
@@ -32,7 +32,7 @@ Unzip to arrive at installer executables: EPANET-UI_MTP4.exe and SWMM-UI-MTP4.ex
 
 Unit tests are provided in the folder test/core/swmm and test/core/epanet.  To run these tests, run the python script test_all within each folder. User interface tests are available in test/ui. A full testing report is available at:
 
-https://cdn.rawgit.com/USEPA/SWMM-EPANET_User_Interface/master/doc/EPATestingReport_MTP2.docx
+https://github.com/USEPA/SWMM-EPANET_User_Interface/blob/master/doc/EPATestingReport_PhaseI_20170502_HGL_A.docx
 
 ### System Documentation
 
