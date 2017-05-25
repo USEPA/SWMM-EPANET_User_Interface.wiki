@@ -21,12 +21,7 @@ The main improvements in this release:
     
 ### Installation Instructions
 
-Windows (64-bit) installation packages for SWMM and EPANET can be obtained from the following links:
-
-- https://github.com/USEPA/SWMM-EPANET_User_Interface/releases/download/MTP4/EPANET-UI-MTP4.zip
-- https://github.com/USEPA/SWMM-EPANET_User_Interface/releases/download/MTP4/SWMM-UI-MTP4.zip
-
-Unzip to arrive at installer executables: EPANET-UI_MTP4.exe and SWMM-UI-MTP4.exe
+Please visit the [latest release (MTP4r1) page](https://github.com/USEPA/SWMM-EPANET_User_Interface/releases/tag/MTP4r1) for installers
 
 Modeling related files in the package:
 - examples: this directory contains the sample model input files. Under the 'import_gis' sub folder, sample GeoJson data files are located that can be imported into the software to form a complete model network.
