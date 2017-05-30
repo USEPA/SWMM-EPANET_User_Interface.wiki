@@ -10,6 +10,8 @@ The following updates are included in this first revision of MTP4 release:
  automatic update of pattern id references after name change
 </pre>
 
+See [Tutorials](https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/Tutorials)
+
 Windows (64-bit) installation packages for SWMM and EPANET can be obtained from the following links:
 
 - https://github.com/USEPA/SWMM-EPANET_User_Interface/releases/download/MTP4r1/EPANET-UI-MTP4r1.exe
