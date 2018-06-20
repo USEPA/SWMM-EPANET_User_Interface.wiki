@@ -1,43 +1,32 @@
 Windows is the original development platform and is the one documented here. If you are developing on another platform, please use these instructions as a starting point and share with us the particular steps needed on your platform.
 
 # Install software to access GitHub #
-There are several options available, some with command-line access and others with Explorer shell integration or stand-alone GUIs. The PyCharm development environment, which we recommend, can access git if it is installed from:  
-https://git-scm.com/downloads
+There are several options available, some with command-line access and others with Explorer shell integration or stand-alone GUIs. You can download git software from https://git-scm.com/downloads. 
 
 # Install PyCharm Community IDE #
-https://www.jetbrains.com/pycharm/
-This is the recommended development environment, but you can use your favorite Python development environment.
+https://www.jetbrains.com/pycharm/download/
+You can download the 'Community' version. There is no need for the professional version.
+In addition to PyCharm, you can use your favorite Python development environment.
 
 # Install QGIS #
 
-1. Visit https://www.qgis.org/en/site/forusers/download.html and under "For Advanced Users" get the OSGeo4W Network Installer (64 bit)
+1. Visit https://qgis.org/en/site/forusers/download.html and under "Download for Windows", click the "OSGeo4W Network Installer (64bit)" to download the "osgeo4w-setup-x86_64.exe" installer program
 
-1. Run the installer and choose "Advanced Install" then "Install from Internet"
+2. Run the installer and choose "Express Desktop Install" and then accept all default settings to install the latest QGIS desktop application and all necessary libraries. We don't recommend install to a remote network directory.
 
-1. Root Directory: C:\OSGeo4W64 (adjust instructions below if not) and "Install For All Users".
-    Allow it to "Create icon on Desktop" and "Add icon to Start Menu"
-
-1. Local Package Directory: C:\OSGeo4W64\Temp  Start menu name: the default is fine.
-
-1. Select Your Internet Connection: probably "Direct Connection" or consult your local computer support.
-
-1. Choose a Download Site: select the first site on the list if it is not already selected.
-
-1. Select Packages: (Note: for some packages there is a -dev version also available that you do not want.) In command line utilities, select: **python-core, python-tools. python-tcltk, setup, shell**. In desktop, select **qgis-full**. In libs, choose **gdal-filegdb**, **python-devel** and **setuptools**.
-
-1. The next step will warn that additional packages need to be installed. Make sure "Install these packages" is selected, press Next, agree to several licenses, then wait a while for all the parts to be downloaded and installed.
-
-1. In Control Panel/System/Advanced/Environment Variables/User, set some variables: (Note: PATH will likely already have a value. You can keep this value by putting the new value first, then a semicolon, then the existing value. Remove any existing parts of the path that reference Anaconda or Python.)
+3. In Control Panel/System/Advanced/Environment Variables/User, set some variables: (Note: PATH will likely already have a value. You can keep this value by putting the new value first, then a semicolon, then the existing value. Remove any existing parts of the path that reference Anaconda or Python.)
 
     OSGEO4W_ROOT=C:\OSGeo4W64  
     QGIS=C:\OSGeo4W64\apps\qgis  
     QGIS_PREFIX_PATH=C:\OSGeo4W64\apps\qgis  
     PATH=C:\OSGeo4W64\bin;C:\OSGeo4W64\apps\qgis\bin  
-    PYTHONHOME=C:\OSGeo4W64\apps\Python27  
+    PYTHONHOME=C:\OSGeo4W64\apps\Python36  
     PYTHONPATH=C:\OSGeo4W64\apps\qgis\python  
 
-1. NumPy and SciPy are not correctly installed by the default pip commands, so they need special steps:
-    Download NumPy as a package from:
+At this point, check out the code base from the 'dev-ui-py3qt5' branch from the repo, you should be able to open the project from PyCharm.
+
+You might need to install additional libraries such as Numpy, Scipy, and Pandas, which can be installed from within PyCharm :
+.     Download NumPy as a package from:
     http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
     get the latest numpy+mkl that has cp27 and win_amd64 in the file name, for example:
     numpy-1.11.1+mkl-cp27-cp27m-win_amd64.whl
