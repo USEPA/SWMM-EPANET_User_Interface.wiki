@@ -25,34 +25,7 @@ In addition to PyCharm, you can use your favorite Python development environment
 
 At this point, check out the code base from the 'dev-ui-py3qt5' branch from the repo, you should be able to open the project from PyCharm.
 
-You might need to install additional libraries such as Numpy, Scipy, and Pandas, which can be installed from within PyCharm :
-.     Download NumPy as a package from:
-    http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
-    get the latest numpy+mkl that has cp27 and win_amd64 in the file name, for example:
-    numpy-1.11.1+mkl-cp27-cp27m-win_amd64.whl
-
-1. Download SciPy as a package from:
-    http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy
-    get the latest scipy that has cp27 and win_amd64 in the file name, for example:
-    scipy-0.18.0-cp27-cp27m-win_amd64.whl
-
-1. Download Pandas as a package from:
-    http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas
-    get the latest that has cp27 and win_amd64 in the file name, for example:
-    pandas-0.19.0-cp27-cp27m-win_amd64.whl
-
-1. Open an OSGeo4W Shell using the icon the installer created on the desktop. Ignore insecure platform warnings and issue the following commands:  
-python -m pip install --upgrade pip  
-pip install qtconsole  
-pip install enum34  
-pip install matplotlib --upgrade  
-It is fine if the following two uninstall commands fail:  
-pip uninstall numpy  
-pip uninstall scipy  
-pip install numpy- filename downloaded above.whl  
-pip install scipy- filename downloaded above.whl
-pip install pandas- filename downloaded above.whl  
-
+You might need to install additional libraries such as Numpy, Scipy, and Pandas, which can be installed from within PyCharm under the 'Setting::Project Interpreter' option.
 
 # Get source code from GitHub
 ## Using PyCharm:
@@ -64,7 +37,7 @@ Directory Name: recommend leaving it as the default: SWMM-EPANET_User_Interface
 Press Clone.
 Answer Yes when asked whether to open the directory.  
 If you do not see the project files, use View/Tool Windows/Project.  
-This is the latest release version. For the development version, find “Git: master” in the status bar in the lower right part of PyCharm, click it, choose another branch such as origin/dev or origin/dev-ui, “Checkout as new local branch”,
+This is the latest release version. For the development version, find “Git: master” in the status bar in the lower right part of PyCharm, click it, choose another branch such as origin/dev or origin/dev-ui-py3qt5, “Checkout as new local branch”,
 Enter name of new branch: keep the default name  
 OK
 
