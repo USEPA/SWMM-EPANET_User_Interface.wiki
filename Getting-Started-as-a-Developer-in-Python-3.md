@@ -23,7 +23,7 @@ In addition to PyCharm, you can use your favorite Python development environment
     PYTHONHOME=C:\OSGeo4W64\apps\Python36  
     PYTHONPATH=C:\OSGeo4W64\apps\qgis\python  
 
-At this point, check out the code base from the 'dev-ui-py3qt5' branch from the repo, you should be able to open the project from PyCharm.
+At this point, check out the code base from the **'dev-ui-py3qt5'** branch from the repo, you should be able to open the project from PyCharm.
 
 You might need to install additional libraries such as Numpy, Scipy, and Pandas, which can be installed from within PyCharm under the 'Setting::Project Interpreter' option.
 
