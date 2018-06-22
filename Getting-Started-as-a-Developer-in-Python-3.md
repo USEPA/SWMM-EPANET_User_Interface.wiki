@@ -14,14 +14,14 @@ In addition to PyCharm, you can use your favorite Python development environment
 
 2. Run the installer and choose "Express Desktop Install" and then accept all default settings to install the latest QGIS desktop application and all necessary libraries. We don't recommend install to a remote network directory.
 
-3. In Control Panel/System/Advanced/Environment Variables/User, set some variables: (Note: PATH will likely already have a value. You can keep this value by putting the new value first, then a semicolon, then the existing value. Remove any existing parts of the path that reference Anaconda or Python.)
+3. In Control Panel/System/Advanced/Environment Variables/User, set some variables: (Note: PATH will likely already have a value. You can keep this value by putting the new value first, then a semicolon, then the existing value. Remove any existing parts of the path that reference Anaconda or Python. Some of the environmental variables below might be redundant.) 
 
     OSGEO4W_ROOT=C:\OSGeo4W64  
     QGIS=C:\OSGeo4W64\apps\qgis  
     QGIS_PREFIX_PATH=C:\OSGeo4W64\apps\qgis  
-    PATH=C:\OSGeo4W64\bin;C:\OSGeo4W64\apps\qgis\bin  
+    PATH=C:\OSGeo4W64\bin;C:\OSGeo4W64\apps\qgis\bin;C:\OSGeo4W64\apps\qgis\python\PyQt5;C:\OSGeo4W64\apps\Python36
     PYTHONHOME=C:\OSGeo4W64\apps\Python36  
-    PYTHONPATH=C:\OSGeo4W64\apps\qgis\python  
+    PYTHONPATH=C:\OSGeo4W64\apps\qgis\python;C:\OSGeo4W64\apps\Python36\lib;C:\OSGeo4W64\apps\Python36\DLLs
 
 At this point, check out the code base from the **'dev-ui-py3qt5'** branch from the repo, you should be able to open the project from PyCharm.
 
