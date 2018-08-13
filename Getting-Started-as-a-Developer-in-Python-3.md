@@ -61,12 +61,12 @@ OK
 
 2. Inside PyCharm, open python console (Tools-> Python Console... menu option), then type in the following code to install the downloaded SWMM output api whl:
 
->>> `import pip`
->>> `def install_whl(path):`
-... `    pip.main(['install', path])`
-...     
->>> `wpath = "C:/path/to/the/wheel/file/swmm_output-0.2.0.dev0-cp36-cp36m-win_amd64.whl"`
->>> `install_whl(wpath)`
+`>>> import pip`
+`>>> def install_whl(path):`
+`...     pip.main(['install', path])`
+`...     `
+`>>> wpath = "C:/path/to/the/wheel/file/swmm_output-0.2.0.dev0-cp36-cp36m-win_amd64.whl"`
+`>>> install_whl(wpath)`
 
 if it is installed successfully, then the `swmm.output` python namespace will be available in the program.
 
