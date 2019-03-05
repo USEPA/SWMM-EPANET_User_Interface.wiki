@@ -22,11 +22,11 @@ In addition to PyCharm, you can use your favorite Python development environment
 
 * QGIS_PREFIX_PATH=C:\OSGeo4W64\apps\qgis  
 
-* PATH=C:\OSGeo4W64\bin;C:\OSGeo4W64\apps\qgis\bin;C:\OSGeo4W64\apps\qgis\python\PyQt5;C:\OSGeo4W64\apps\Python36;C:\OSGeo4W64\apps\Qt5\bin
+* PATH=C:\OSGeo4W64\bin;C:\OSGeo4W64\apps\qgis\bin;C:\OSGeo4W64\apps\qgis\python\PyQt5;C:\OSGeo4W64\apps\Python37;C:\OSGeo4W64\apps\Qt5\bin;C:\OSGeo4W64\apps\qt5\plugins\platforms;C:\OSGeo4W64\apps\qt5\plugins
 
-* PYTHONHOME=C:\OSGeo4W64\apps\Python36  
+* PYTHONHOME=C:\OSGeo4W64\apps\Python37  
 
-* PYTHONPATH=C:\OSGeo4W64\apps\qgis\python;C:\OSGeo4W64\apps\Python36\lib;C:\OSGeo4W64\apps\Python36\DLLs
+* PYTHONPATH=C:\OSGeo4W64\apps\qgis\python;C:\OSGeo4W64\apps\Python37\lib;C:\OSGeo4W64\apps\Python37\DLLs
 
 At this point, check out the code base from the **'dev-ui-py3qt5'** branch from the repo, you should be able to open the project from PyCharm.
 
