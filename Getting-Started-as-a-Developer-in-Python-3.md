@@ -57,7 +57,7 @@ OK
 - Green “Play” button runs the last thing you chose to run, “Bug” button next to it runs in debug mode.    
 
 # Install SWIG SWMM Output API from wheel #
-1. Click to download SWIG SWMM Output API wheel file: [swmm_output-0.2.0.dev0-cp36-cp36m-win_amd64.whl](https://github.com/OpenWaterAnalytics/swmm-python/releases/download/v0.2.0-dev/swmm_output-0.2.0.dev0-cp36-cp36m-win_amd64.whl) and save it to a directory of your choosing.
+1. Click to download SWIG SWMM Output API wheel file: [swmm.output-0.4.0.dev0-cp37-cp37m-win_amd64.whl](https://github.com/OpenWaterAnalytics/swmm-python/releases/download/v0.3.0-dev/swmm.output-0.4.0.dev0-cp37-cp37m-win_amd64.whl) and save it to a directory of your choosing.
 
 2. Inside PyCharm, open python console (Tools-> Python Console... menu option), then type in the following code to install the downloaded SWMM output api whl:
 
