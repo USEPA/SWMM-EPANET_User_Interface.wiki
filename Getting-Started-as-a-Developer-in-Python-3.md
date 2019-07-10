@@ -50,7 +50,7 @@ OK
 - In the Project view, right-click folder "src" and choose "Mark Directory As"/"Sources Root"
 - Right-click the top item in the Project view "SWMM-EPANET_User_Interface..." and "Mark Directory As"/"Sources Root"
 - File/Settings/Build, Execution, Deployment/Console/Python Console: check "Add source roots to PYTHONPATH", press OK.
-- File/Settings/Project:.../Project Interpreter: choose C:\OSGeo4W64\bin\python.exe, press OK.
+- File/Settings/Project:.../Project Interpreter: choose C:\OSGeo4W64\apps\Python37\python.exe, press OK.
 - Wait while PyCharm searches through the Python folders. (Status is in bottom bar of PyCharm.)
 - This can take a long time. You can look at code while this happens, but need to wait to run after it completes.
 - In the Project window under src\ui Right-click “SWMM/frmMainSWMM.py” or EPANET/frmMainEPANET, and choose Debug.
