@@ -70,6 +70,14 @@ wpath = "C:/path/to/whl/file/swmm.output-0.4.0.dev2-cp37-cp37m-win_amd64.whl"
 install_whl(wpath)
 </pre>
 
+or
+
+if QGIS' python install from OSGeo4W is configured properly, i.e. the command 'pip' is recognized in Windows command console, one can directly install the whl via the following command:
+
+`pip install /path/to/whl/file/swmm.output-0.4.0.dev2-cp37-cp37m-win_amd64.whl`
+
+which will install the `swmm.output` library into `C:\OSGeo4W64\apps\Python37\Lib\site-packages` directory.
+
 if it is installed successfully, then the `swmm.output` python namespace will be available in the program.
 
 # THIS IS THE END OF INSTRUCTIONS FOR NORMAL DEVELOPMENT SETUP
