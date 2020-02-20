@@ -2,12 +2,13 @@ First step is to properly setup the development environment using the [suggested
 
 Next, we need to do a few preparations as listed below:
 
-    Need to create an empty file, pyconfig.h, in the folder C:\OSGeo4W64\apps\Python37\include
-    Remove the following files from C:\OSGeo4W64\apps\Python37\Lib\site-packages\PyInstaller\hooks\
-        hook-PyQt5.QtWebEngineWidgets.py
-        hook-PyQt5.QtWebKitWidgets.py
-Put the following files into 'C:\OSGeo4W64\apps\Qt5\bin' folder: [assistant.exe](https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/Getting-Started-as-a-Developer-in-Python-3)
-        [Qt5Help.dll](https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/files/Qt5Help.dll)
+a). Need to create an empty file, pyconfig.h, in the folder C:\OSGeo4W64\apps\Python37\include
+
+b). Remove the following files (`hook-PyQt5.QtWebEngineWidgets.py` and `hook-PyQt5.QtWebKitWidgets.py`) from `C:\OSGeo4W64\apps\Python37\Lib\site-packages\PyInstaller\hooks\` folder   
+
+c). Put the following files into 'C:\OSGeo4W64\apps\Qt5\bin' folder: [assistant.exe](https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/files/assistant.exe), [Qt5Help.dll](https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/files/Qt5Help.dll)
+
+d). Download the [src.zip](https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/files/src.zip) file, unzip it to C:\src folder
 
 Next, change into the directory containing the model-specific main form, remove any previously created package, and run pyinstaller. 
 
