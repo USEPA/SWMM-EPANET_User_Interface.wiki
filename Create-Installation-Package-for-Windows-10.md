@@ -6,6 +6,8 @@ Next, we need to do a few preparations as listed below:
     Remove the following files from C:\OSGeo4W64\apps\Python37\Lib\site-packages\PyInstaller\hooks\
         hook-PyQt5.QtWebEngineWidgets.py
         hook-PyQt5.QtWebKitWidgets.py
+Put the following files into 'C:\OSGeo4W64\apps\Qt5\bin' folder: [assistant.exe](https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/Getting-Started-as-a-Developer-in-Python-3)
+        [Qt5Help.dll](https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/files/Qt5Help.dll)
 
 Next, change into the directory containing the model-specific main form, remove any previously created package, and run pyinstaller. 
 
