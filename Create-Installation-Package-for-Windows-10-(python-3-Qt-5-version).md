@@ -1,4 +1,4 @@
-First step is to properly setup the development environment using the [suggested setup process](https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/Getting-Started-as-a-Developer-in-Python-3). This includes checking out the source code from git repo. This instruction assumes that the source codes are saved into `C:\dev\SWMM-EPANET_User_Interface\` directory. 
+First step is to properly setup the development environment using the [suggested setup process](https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/Getting-Started-as-a-Developer-in-Python-3). This includes checking out the source code from git repo. This instruction assumes that the source codes are saved into `C:\dev\SWMM-EPANET_User_Interface\` directory. After setting up the development environment, please install PyInstaller and tornado python packages in the development environment.
 
 Next, we need to do a few preparations as listed below:
 
