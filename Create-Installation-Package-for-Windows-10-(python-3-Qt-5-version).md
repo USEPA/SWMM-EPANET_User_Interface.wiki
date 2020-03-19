@@ -8,7 +8,7 @@ b). Remove the following files (`hook-PyQt5.QtWebEngineWidgets.py` and `hook-PyQ
 
 c). Put the following files into 'C:\OSGeo4W64\apps\Qt5\bin' folder: [assistant.exe](https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/files/assistant.exe), [Qt5Help.dll](https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/files/Qt5Help.dll)
 
-d). Download the [src.zip](https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/files/src.zip) file, unzip it to C:\src folder
+d). Download the [src.zip](https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/files/src.zip) file, unzip it to C:\src folder [NOTE: on windows 10, after download, please right-mouse-click on the zip file and go to 'Properties' and check 'Unblock' checkbox then apply]
 
 Next, change into the directory containing the model-specific main form, remove any previously created package, and run pyinstaller. 
 
