@@ -10,27 +10,30 @@ In addition to PyCharm, you can use your favorite Python development environment
 
 # Install QGIS #
 
-1. Visit https://qgis.org/en/site/forusers/download.html and under "Download for Windows", click the "OSGeo4W Network Installer (64bit)" to download the "osgeo4w-setup-x86_64.exe" installer program
+1. Visit https://qgis.org/en/site/forusers/download.html and under "Download for Windows", click the "QGIS Standalone Installer (64bit)" to download the "QGIS-OSGeo4W-Version-Setup-x86_64.exe" installer program.
 
-2. Run the installer and choose "Express Desktop Install" and then accept all default settings to install the latest QGIS desktop application and all necessary libraries. We don't recommend install to a remote network directory.
+2. Run the installer and choose to install into the C:\OSGeo4W64\ directory and then accept all other default settings. We don't recommend install to a remote network directory. Also, one does NOT need to install the sample datasets.
 
-3. In Control Panel/System/Advanced/Environment Variables/User, set some variables: (Note: PATH will likely already have a value. You can keep this value by putting the new value first, then a semicolon, then the existing value. Remove any existing parts of the path that reference Anaconda or Python. Some of the environmental variables below might be redundant.) 
+3. In Control Panel->User Accounts->Change my environment variables, set some variables: (Note: PATH will likely already have a value. You can keep this value by putting the new value first, then a semicolon, then the existing value. Remove any existing parts of the path that reference Anaconda or Python. Some of the environmental variables below might be redundant.) 
 
-* OSGEO4W_ROOT=C:\OSGeo4W64  
-
-* QGIS=C:\OSGeo4W64\apps\qgis  
-
-* QGIS_PREFIX_PATH=C:\OSGeo4W64\apps\qgis  
-
-* PATH=C:\OSGeo4W64\bin;C:\OSGeo4W64\apps\qgis\bin;C:\OSGeo4W64\apps\qgis\python\PyQt5;C:\OSGeo4W64\apps\Python37;C:\OSGeo4W64\apps\Qt5\bin;C:\OSGeo4W64\apps\qt5\plugins\platforms;C:\OSGeo4W64\apps\qt5\plugins
-
+* OSGEO4W_ROOT=C:\OSGeo4W64
 * PYTHONHOME=C:\OSGeo4W64\apps\Python37  
-
 * PYTHONPATH=C:\OSGeo4W64\apps\qgis\python;C:\OSGeo4W64\apps\Python37\lib;C:\OSGeo4W64\apps\Python37\DLLs
+* QGIS_PREFIX_PATH=C:\OSGeo4W64\apps\qgis
+* QT_PLUGIN_PATH=C:\OSGeo4W64\apps\qgis\qtplugins;C:\OSGeo4W64\apps\qt5\qtplugins;C:\OSGeo4W64\apps\qt5\qtplugins\platforms;
+* PATH=C:\OSGeo4W64\apps\qt5\qtplugins;C:\OSGeo4W64\apps\qt5\qtplugins\platforms;C:\OSGeo4W64\bin;C:\OSGeo4W64\apps\qgis\bin;C:\OSGeo4W64\apps\qgis\python\PyQt5;C:\OSGeo4W64\apps\Python37;C:\OSGeo4W64\apps\Python37\Scripts;C:\OSGeo4W64\apps\Qt5\bin;
+* O4W_QT_PLUGINS=C:\OSGeo4W64\apps\Qt5\plugins
+* O4W_QT_PREFIX=C:\OSGeo4W64\apps\Qt5
+* O4W_QT_TRANSLATIONS=C:\OSGeo4W64\apps\Qt5\translations
+* O4W_QT_LIBRARIES=C:\OSGeo4W64\apps\Qt5\lib
+* O4W_QT_HEADERS=C:\OSGeo4W64\apps\Qt5\include
+* O4W_QT_DOC=C:\OSGeo4W64\apps\Qt5\doc
+* O4W_QT_BINARIES=C:\OSGeo4W64\apps\Qt5\bin
 
-At this point, check out the code base from the **'dev-ui-py3qt5'** branch from the repo, you should be able to open the project from PyCharm.
 
-You might need to install additional libraries such as Numpy, Scipy, and Pandas, which can be installed from within PyCharm under the 'Setting::Project Interpreter' option.
+At this point, git clone the repo into C:\dev folder and then check out the **'dev-ui-py3qt5'** branch, you should be able to open the project from PyCharm.
+
+You will need to install additional libraries: Pandas, tornado, which can be installed from within PyCharm under the 'Setting::Project Interpreter' option.
 
 # Get source code from GitHub
 ## Using PyCharm:
