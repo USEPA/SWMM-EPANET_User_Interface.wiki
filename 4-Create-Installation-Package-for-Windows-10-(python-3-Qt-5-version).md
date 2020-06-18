@@ -26,7 +26,9 @@ For EPANET, these steps are similar:
     rmdir /S /Q build dist
     pyinstaller --clean frmMainEPANET_py3qt5.spec
 
-It is expected for there to be a lot of warnings. This will take some time to complete and it will create two folders: build and dist. The build folder can be ignored or deleted. The dist folder contains one folder which has all that is needed to run the software, with the main executable named after the main form. For SWMM, this folder will be SWMM-EPANET_User_Interface\src\ui\SWMM\dist\SWMM-UI, for EPANET it will be SWMM-EPANET_User_Interface\src\ui\EPANET\dist\EPANET-UI. The next steps call this folder *-UI. Copy a few additional items into this folder before proceeding:
+It is expected for there to be a lot of warnings. This will take some time to complete and it will create two folders: build and dist. The build folder can be ignored or deleted. The dist folder contains one folder which has all that is needed to run the software, with the main executable named after the main form. For SWMM, this folder will be `SWMM-EPANET_User_Interface\src\ui\SWMM\dist\SWMM-UI`, for EPANET it will be `SWMM-EPANET_User_Interface\src\ui\EPANET\dist\EPANET-UI`, which will be referred to as `*-UI` folder in the remainder of this document. Copy a few additional items into this folder before proceeding:
+
+- copy `C:\OSGeo4W64\apps\qgis\resources\` folder into `*-UI\` folder
 
 Test by running the executable SWMM-UI.exe or EPANET-UI.exe. When the main application window is displayed, then it is a success.
 
