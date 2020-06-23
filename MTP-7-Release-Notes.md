@@ -1,15 +1,15 @@
-This page describes the contents of MTP #4, including a description of the capabilities, installation instructions, instructions for running the software, test sequences and results, and system documentation.
+This page describes the contents of MTP #7, including a description of the capabilities, installation instructions, instructions for running the software, test sequences and results, and system documentation.
 
 Description of Capabilities
 
-This MTP (Minimum Testable Product) is released for beta testing of general functionality of the EPANET and SWMM user interface. This is the first full function release that can be used to create new project and modify existing project, while taking advantage of the mapping capability in rendering projected GIS data.
+This MTP (Minimum Testable Product) is released for beta testing of general functionality of the EPANET and SWMM user interface. This is the latest full function release that can be used to create new project and modify existing project, while taking advantage of the mapping capability in rendering projected GIS data.
 
 The main improvements in this release:
 
 - More stable map display of model objects
 - More stable workflow for creating and editing projects
 - More stable GIS functions and support more use cases
-- Support more Windows operating systems (7, 8, and 10)
+- Support more Windows operating systems (8 and 10)
 - Smaller install package
 
 Main improvement in GIS functionalities:
@@ -21,7 +21,7 @@ Main improvement in GIS functionalities:
     
 ### Installation Instructions
 
-Please visit the [latest release (MTP4r1) page](https://github.com/USEPA/SWMM-EPANET_User_Interface/releases/tag/MTP4r1) for installers
+Please visit the [latest release (MTP7r0) page](https://github.com/USEPA/SWMM-EPANET_User_Interface/releases/tag/MTP7r0) for installers
 
 Modeling related files in the package:
 - examples: this directory contains the sample model input files. Under the 'import_gis' sub folder, sample GeoJson data files are located that can be imported into the software to form a complete model network.
