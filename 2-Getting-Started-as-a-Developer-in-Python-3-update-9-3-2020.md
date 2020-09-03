@@ -14,7 +14,7 @@ In addition to PyCharm, you can use your favorite Python development environment
 
 2. Run the installer and choose to install into the C:\OSGeo4W64\ directory and then accept all other default settings. We don't recommend install to a remote network directory. Also, one does NOT need to install the sample datasets.
 
-3. In Control Panel->User Accounts->Change my environment variables, set some variables: (Note: PATH will likely already have a value. You can keep this value by putting the new value first, then a semicolon, then the existing value. Remove any existing parts of the path that reference Anaconda or Python. Some of the environmental variables below might be redundant.) 
+3. In Control Panel-> system and security ->  system -> advanced system setting - > Environment Variable under Advanced. Then at System variable, click” new...”, put the “variable name”, and “variable value” For example, “OSGEO4W_ROOT=C:\OSGeo4W64”,  is variable name is OSGEO4W_ROOT, and variable value is C:\OSGeo4W64 (Note: PATH will likely already have a value. You can keep this value by putting the new value first, then a semicolon, then the existing value. Remove any existing parts of the path that reference Anaconda or Python. Some of the environmental variables below might be redundant.) 
 
 * OSGEO4W_ROOT=C:\OSGeo4W64
 * PYTHONHOME=C:\OSGeo4W64\apps\Python37  
