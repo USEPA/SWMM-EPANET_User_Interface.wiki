@@ -1,7 +1,7 @@
 # Directions
 - Follow these directions if you want to setup a development environment and create an installation package from a command prompt.  This can be helpful if you can't easily set environment variables for your user or if you can't easily modify files located directly on C:\ .  The instructions below should explain how to do most of this from the command line.
 - First you want to get a development environment set up.  You'll do most of the steps listed at https://github.com/USEPA/SWMM-EPANET_User_Interface/wiki/2-Getting-Started-as-a-Developer-in-Python-3 with some modifications.
-    - Install https://qgis.org/downloads/QGIS-OSGeo4W-3.6.0-1-Setup-x86_64.exe to C:/OSGeo4W64
+    - Install https://qgis.org/downloads/QGIS-OSGeo4W-3.6.0-1-Setup-x86_64.exe to C:\OSGeo4W64
     - Modify the script Michael Tryby developed to point to where your PyCharm is located.  Save it as a .bat file.  You can use it to launch PyCharm:
 
     ```cmd
