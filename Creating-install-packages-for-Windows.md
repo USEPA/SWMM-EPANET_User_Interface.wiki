@@ -2,7 +2,7 @@
 
 pip install pyinstaller
 
-Edit a file to make PyInstaller set the correct api version: In the Python installation folder (for example OSGeo4W64\apps\Python27) in Lib\site-packages\PyInstaller\loader\rthooks, edit the file pyi_rth_qt4plugins.py.
+Edit a file to make PyInstaller set the correct api version: In the Python installation folder (for example OSGeo4W64\apps\Python37) in Lib\site-packages\PyInstaller\loader\rthooks, edit the file pyi_rth_qt4plugins.py.
 
 After the lines:
 
