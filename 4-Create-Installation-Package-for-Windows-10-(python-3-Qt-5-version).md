@@ -44,7 +44,7 @@ http://www.jrsoftware.org/isinfo.php
 
 The Inno Setup configuration file for building each package is included in the repository:
 
-https://github.com/USEPA/SWMM-EPANET_User_Interface/blob/master/src/ui/SWMM/SWMM-UI_py3qt5.iss
+https://github.com/USEPA/SWMM-EPANET_User_Interface/blob/master/src/ui/SWMM/SWMM-UI-py3qt5.iss
 
 https://github.com/USEPA/SWMM-EPANET_User_Interface/blob/master/src/ui/EPANET/EPANET-UI_py3qt5.iss
 
