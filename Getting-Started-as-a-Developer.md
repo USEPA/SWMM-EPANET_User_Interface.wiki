@@ -12,57 +12,57 @@ This is the recommended development environment, but you can use your favorite P
 
 1. Visit https://www.qgis.org/en/site/forusers/download.html and under "For Advanced Users" get the OSGeo4W Network Installer (64 bit)
 
-1. Run the installer and choose "Advanced Install" then "Install from Internet"
+2. Run the installer and choose "Advanced Install" then "Install from Internet"
 
-1. Root Directory: C:\OSGeo4W64 (adjust instructions below if not) and "Install For All Users".
+3. Root Directory: C:\OSGeo4W64 (adjust instructions below if not) and "Install For All Users".
     Allow it to "Create icon on Desktop" and "Add icon to Start Menu"
 
-1. Local Package Directory: C:\OSGeo4W64\Temp  Start menu name: the default is fine.
+4. Local Package Directory: C:\OSGeo4W64\Temp  Start menu name: the default is fine.
 
-1. Select Your Internet Connection: probably "Direct Connection" or consult your local computer support.
+5. Select Your Internet Connection: probably "Direct Connection" or consult your local computer support.
 
-1. Choose a Download Site: select the first site on the list if it is not already selected.
+6. Choose a Download Site: select the first site on the list if it is not already selected.
 
-1. Select Packages: (Note: for some packages there is a -dev version also available that you do not want.) In command line utilities, select: **python-core, python-tools. python-tcltk, setup, shell**. In desktop, select **qgis-full**. In libs, choose **gdal-filegdb**, **python-devel** and **setuptools**.
+7. Select Packages: (Note: for some packages there is a -dev version also available that you do not want.) In command line utilities, select: **python-core, python-tools. python-tcltk, setup, shell**. In desktop, select **qgis-full**. In libs, choose **gdal-filegdb**, **python-devel** and **setuptools**.
 
-1. The next step will warn that additional packages need to be installed. Make sure "Install these packages" is selected, press Next, agree to several licenses, then wait a while for all the parts to be downloaded and installed.
+8. The next step will warn that additional packages need to be installed. Make sure "Install these packages" is selected, press Next, agree to several licenses, then wait a while for all the parts to be downloaded and installed.
 
-1. In Control Panel/System/Advanced/Environment Variables/User, set some variables: (Note: PATH will likely already have a value. You can keep this value by putting the new value first, then a semicolon, then the existing value. Remove any existing parts of the path that reference Anaconda or Python.)
+9. In Control Panel/System/Advanced/Environment Variables/User, set some variables: (Note: PATH will likely already have a value. You can keep this value by putting the new value first, then a semicolon, then the existing value. Remove any existing parts of the path that reference Anaconda or Python.)
 
     OSGEO4W_ROOT=C:\OSGeo4W64  
     QGIS=C:\OSGeo4W64\apps\qgis  
     QGIS_PREFIX_PATH=C:\OSGeo4W64\apps\qgis  
     PATH=C:\OSGeo4W64\bin;C:\OSGeo4W64\apps\qgis\bin  
-    PYTHONHOME=C:\OSGeo4W64\apps\Python27  
+    PYTHONHOME=C:\OSGeo4W64\apps\Python37  
     PYTHONPATH=C:\OSGeo4W64\apps\qgis\python  
 
-1. NumPy and SciPy are not correctly installed by the default pip commands, so they need special steps:
+10. NumPy and SciPy are not correctly installed by the default pip commands, so they need special steps:
     Download NumPy as a package from:
     http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
     get the latest numpy+mkl that has cp27 and win_amd64 in the file name, for example:
-    numpy-1.11.1+mkl-cp27-cp27m-win_amd64.whl
+    numpy-1.11.1+mkl-cp27-cp27m-win_amd64.whl or whatever is the latest version.
 
-1. Download SciPy as a package from:
+11. Download SciPy as a package from:
     http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy
     get the latest scipy that has cp27 and win_amd64 in the file name, for example:
-    scipy-0.18.0-cp27-cp27m-win_amd64.whl
+    scipy-0.18.0-cp27-cp27m-win_amd64.whl or whatever is the latest version.
 
-1. Download Pandas as a package from:
+12. Download Pandas as a package from:
     http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas
     get the latest that has cp27 and win_amd64 in the file name, for example:
-    pandas-0.19.0-cp27-cp27m-win_amd64.whl
+    pandas-0.19.0-cp27-cp27m-win_amd64.whl or whatever is the latest version
 
-1. Open an OSGeo4W Shell using the icon the installer created on the desktop. Ignore insecure platform warnings and issue the following commands:  
+13. Open an OSGeo4W Shell using the icon the installer created on the desktop. Ignore insecure platform warnings and issue the following commands:  
 python -m pip install --upgrade pip  
-pip install qtconsole  
-pip install enum34  
-pip install matplotlib --upgrade  
+pip -m install qtconsole  
+pip -m install enum34  
+pip -m install matplotlib --upgrade  
 It is fine if the following two uninstall commands fail:  
 pip uninstall numpy  
 pip uninstall scipy  
-pip install numpy- filename downloaded above.whl  
-pip install scipy- filename downloaded above.whl
-pip install pandas- filename downloaded above.whl  
+pip -m install numpy- filename downloaded above.whl  
+pip -m install scipy- filename downloaded above.whl
+pip -m install pandas- filename downloaded above.whl  
 
 
 # Get source code from GitHub
@@ -95,7 +95,7 @@ Below are specialized instructions for unusual situations:
 If you are going to generate documentation with Doxygen:  
 The additional package doxypypy is recommended. (See https://github.com/Feneric/doxypypy.):
 
-    pip install doxypypy
+    pip -m install doxypypy
 
 Create batch file ~\Anaconda2\Scripts\py_filter.bat containing one line:
 
